@@ -1,0 +1,2986 @@
+{
+  "run": {
+    "id": 2,
+    "started_at": "2026-12-03T16:02:51+00:00",
+    "finished_at": "2026-12-03T16:03:32+00:00",
+    "trigger": "cli",
+    "status": "ok",
+    "fingerprint": "b709664dce1f",
+    "provider": "yfinance",
+    "posture": "buy",
+    "message": null
+  },
+  "entries": [
+    {
+      "run_id": 2,
+      "symbol": "TSLA",
+      "rank": 1,
+      "composite": 41.95373460506659,
+      "direction": "call",
+      "direction_label": "Call lean",
+      "conviction": 0.5238509769845024,
+      "net_signal": 0.5238509769845024,
+      "spot": 426.32000732421875,
+      "dollar_volume": 13833386542.433498,
+      "completeness": "11/11",
+      "tie_break_note": null,
+      "contract": {
+        "contract_symbol": "TSLA270319C00440000",
+        "kind": "call",
+        "strike": 440.0,
+        "expiry": "2027-03-19",
+        "dte": 106,
+        "bid": 35.95,
+        "ask": 36.6,
+        "mid": 36.275000000000006,
+        "spread_pct": 1.791867677463814,
+        "open_interest": 2242.0,
+        "volume": 49.0,
+        "implied_volatility": 0.46129383926391604,
+        "delta": 0.5189325777952947
+      },
+      "options_notes": [
+        "Skipped 10 expiry/expiries that would close before the ~60-session hold this setup is expected to need."
+      ],
+      "parameters": [
+        {
+          "run_id": 2,
+          "symbol": "TSLA",
+          "param_key": "rsi",
+          "label": "RSI (14)",
+          "layer": "stock",
+          "status": "ok",
+          "weight": 8.0,
+          "effective_weight": 12.698412698412698,
+          "signal": -0.2367492406020379,
+          "raw_value": 63.10846118001536,
+          "display_value": "63.1",
+          "contribution": -3.006339563200481,
+          "explanation": "RSI 63.1 is approaching your overbought line of 70 without having reached it \u2014 the advance is extended but not yet at the level you flagged. Mildly bearish.",
+          "detail": {
+            "oversold": 30.0,
+            "overbought": 70.0
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "TSLA",
+          "param_key": "ma_cross",
+          "label": "MA 20/50 crossover",
+          "layer": "stock",
+          "status": "ok",
+          "weight": 7.0,
+          "effective_weight": 11.11111111111111,
+          "signal": 0.738047839464127,
+          "raw_value": 1.419266952986739,
+          "display_value": "+1.42%",
+          "contribution": 8.200531549601411,
+          "explanation": "The 20-day average (387.07) is 1.42% above the 50-day (381.65). The last crossover was 58 sessions ago, so this trend is established. Bullish lean.",
+          "detail": {
+            "ma20": 387.0715,
+            "ma50": 381.6548,
+            "bars_since_cross": 58
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "TSLA",
+          "param_key": "macd",
+          "label": "MACD crossover",
+          "layer": "stock",
+          "status": "ok",
+          "weight": 7.0,
+          "effective_weight": 11.11111111111111,
+          "signal": 0.9999998519565507,
+          "raw_value": 1.2314180353795667,
+          "display_value": "+1.231%",
+          "contribution": 11.111109466183896,
+          "explanation": "The MACD line is above its signal line by 1.231% of price \u2014 upward momentum is currently in control. The lines crossed 4 sessions ago, which is the fresh-signal window you configured. Bullish lean.",
+          "detail": {
+            "histogram": 5.249781,
+            "bars_since_cross": 4
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "TSLA",
+          "param_key": "ma200",
+          "label": "200-day MA support/resistance",
+          "layer": "stock",
+          "status": "ok",
+          "weight": 6.0,
+          "effective_weight": 9.523809523809524,
+          "signal": 0.9992566666978455,
+          "raw_value": 11.845712203420138,
+          "display_value": "+11.85%",
+          "contribution": 9.5167301590271,
+          "explanation": "Price (426.32) is 11.85% above the 200-day average (381.17), the long-term line institutions watch as support. The 200-day itself is falling (-0.98% over the past month). Bullish lean.",
+          "detail": {
+            "ma200": 381.1679,
+            "testing_level": false
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "TSLA",
+          "param_key": "volume",
+          "label": "Volume vs 30-day average",
+          "layer": "stock",
+          "status": "ok",
+          "weight": 5.0,
+          "effective_weight": 7.936507936507936,
+          "signal": 0.032795349289258105,
+          "raw_value": 0.23118939373418107,
+          "display_value": "0.23x",
+          "contribution": 0.26028054991474686,
+          "explanation": "Volume is 0.23x its 30-day average, below your 1.5x surge threshold. Price moved +12.15% over the last 5 sessions, so that participation is confirming buyers. No directional edge.",
+          "detail": {
+            "latest_volume": 8591619.0,
+            "average_volume": 37162686.666666664,
+            "move_pct": 12.148
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "TSLA",
+          "param_key": "head_shoulders",
+          "label": "Head & Shoulders",
+          "layer": "stock",
+          "status": "ok",
+          "weight": 5.0,
+          "effective_weight": 7.936507936507936,
+          "signal": 0.6948960927298574,
+          "raw_value": 1.0,
+          "display_value": "bullish \u00b7 confirmed",
+          "contribution": 5.515048354998868,
+          "explanation": "A bullish Head & Shoulders is complete \u2014 the neckline broke and the confirming higher high printed. The pattern rests on a higher low followed by a higher high, which is what makes it valid \u2014 symmetry here is 39% and is only a confidence factor. Shoulders are uneven (39% symmetry). That lowers confidence but does not invalidate the pattern \u2014 the lower-high/lower-low structure is what matters. The measured move projects roughly 467.37. Research puts this pattern's cost-surviving edge near a 60-trading-day hold, so an expiry shorter than that is trading a horizon the evidence does not support.",
+          "detail": {
+            "direction": "bullish",
+            "state": "confirmed",
+            "completion": 1.0,
+            "quality": 0.237,
+            "symmetry": 0.393,
+            "neckline_now": 394.57,
+            "neckline_slope": -1.092224,
+            "is_continuation": false,
+            "in_pullback": false,
+            "target": 467.3733,
+            "expected_hold_sessions": 60,
+            "pivots": {
+              "left_shoulder": {
+                "position": 726,
+                "date": "2026-10-30",
+                "price": 387.52,
+                "kind": "low"
+              },
+              "trough_1": {
+                "position": 727,
+                "date": "2026-11-02",
+                "price": 414.23,
+                "kind": "high"
+              },
+              "head": {
+                "position": 730,
+                "date": "2026-11-05",
+                "price": 338.15,
+                "kind": "low"
+              },
+              "trough_2": {
+                "position": 736,
+                "date": "2026-11-13",
+                "price": 404.4,
+                "kind": "high"
+              },
+              "right_shoulder": {
+                "position": 741,
+                "date": "2026-11-20",
+                "price": 344.33,
+                "kind": "low"
+              }
+            },
+            "notes": [
+              "Shoulders are uneven (39% symmetry). That lowers confidence but does not invalidate the pattern \u2014 the lower-high/lower-low structure is what matters."
+            ]
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "TSLA",
+          "param_key": "iv_rank",
+          "label": "IV Rank / Percentile",
+          "layer": "options",
+          "status": "ok",
+          "weight": 6.0,
+          "effective_weight": 9.523809523809524,
+          "signal": 0.022711627273150285,
+          "raw_value": 97.02380952380952,
+          "display_value": "97",
+          "contribution": 0.1133096012947395,
+          "explanation": "HV Rank (proxy) 97 is in the richer part of its one-year range. Since you are buying premium, you are paying up, and a volatility contraction would erode the position even if you get the direction right. Using realised volatility as a stand-in \u2014 1 of the 60 implied-volatility snapshots needed for a true IV Rank have been collected so far. This switches over automatically.",
+          "detail": {
+            "source": "hv_proxy",
+            "observations": 1,
+            "required_observations": 60,
+            "atm_iv": 44.35
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "TSLA",
+          "param_key": "vol_risk_premium",
+          "label": "Volatility risk premium",
+          "layer": "options",
+          "status": "ok",
+          "weight": 6.0,
+          "effective_weight": 9.523809523809524,
+          "signal": 0.9999887119997236,
+          "raw_value": -30.17527709258035,
+          "display_value": "-30.2pts",
+          "contribution": 4.989000607185995,
+          "explanation": "Implied volatility is 44.4% against 74.5% realised over 21 sessions \u2014 a spread of -30.2 points versus a typical 4.0. You are paying less than the usual premium for exposure to a stock that has been moving more than its options imply. That is the favourable side of this trade for a buyer.",
+          "detail": {
+            "implied_vol": 44.35,
+            "realised_vol": 74.53,
+            "spread": -30.18,
+            "normal_premium": 4.0,
+            "posture": "buy"
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "TSLA",
+          "param_key": "dte_fit",
+          "label": "Days-to-expiration fit",
+          "layer": "options",
+          "status": "ok",
+          "weight": 4.0,
+          "effective_weight": 6.349206349206349,
+          "signal": 0.32053052101554125,
+          "raw_value": 106.0,
+          "display_value": "106d",
+          "contribution": 1.066096676745034,
+          "explanation": "The best available expiry is 106 days out \u2014 16 days longer than your 45-90 days window. More time, but more premium paid for it.",
+          "detail": {
+            "target_low": 45,
+            "target_high": 90,
+            "expiry": "2027-03-19"
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "TSLA",
+          "param_key": "delta_fit",
+          "label": "Delta proximity to target",
+          "layer": "options",
+          "status": "ok",
+          "weight": 5.0,
+          "effective_weight": 7.936507936507936,
+          "signal": 1.0,
+          "raw_value": 0.5189325777952947,
+          "display_value": "+0.52",
+          "contribution": 4.15754743638494,
+          "explanation": "The 440.00 call has a delta of 0.52, inside your 0.45-0.60 target band, so it gets full credit. Delta is computed with Black-Scholes from the chain's 46.1% implied volatility, because yfinance does not publish greeks.",
+          "detail": {
+            "target_low": 0.45,
+            "target_high": 0.6,
+            "contract": "TSLA270319C00440000"
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "TSLA",
+          "param_key": "earnings",
+          "label": "Earnings-date proximity",
+          "layer": "options",
+          "status": "ok",
+          "weight": 4.0,
+          "effective_weight": 6.349206349206349,
+          "signal": 0.009145947038427879,
+          "raw_value": 36.0,
+          "display_value": "36d",
+          "contribution": 0.030419766930342606,
+          "explanation": "Earnings are 36 trading sessions away (27 Jan 2027), away from your 10-session sweet spot, so the volatility-expansion tailwind is weaker.",
+          "detail": {
+            "earnings_date": "2027-01-27",
+            "posture": "buy"
+          }
+        }
+      ],
+      "forward_returns": []
+    },
+    {
+      "run_id": 2,
+      "symbol": "AAPL",
+      "rank": 2,
+      "composite": 21.87049611145559,
+      "direction": "call",
+      "direction_label": "Call lean",
+      "conviction": 0.2695866922596837,
+      "net_signal": 0.2695866922596837,
+      "spot": 345.1300048828125,
+      "dollar_volume": 16248595018.720053,
+      "completeness": "11/11",
+      "tie_break_note": null,
+      "contract": {
+        "contract_symbol": "AAPL270319C00350000",
+        "kind": "call",
+        "strike": 350.0,
+        "expiry": "2027-03-19",
+        "dte": 106,
+        "bid": 18.4,
+        "ask": 18.75,
+        "mid": 18.575,
+        "spread_pct": 1.884253028263803,
+        "open_interest": 11640.0,
+        "volume": 1776.0,
+        "implied_volatility": 0.28104356658935536,
+        "delta": 0.5261766815559573
+      },
+      "options_notes": [
+        "Skipped 10 expiry/expiries that would close before the ~60-session hold this setup is expected to need."
+      ],
+      "parameters": [
+        {
+          "run_id": 2,
+          "symbol": "AAPL",
+          "param_key": "rsi",
+          "label": "RSI (14)",
+          "layer": "stock",
+          "status": "ok",
+          "weight": 8.0,
+          "effective_weight": 12.698412698412698,
+          "signal": 0.04255728790006327,
+          "raw_value": 46.343002475483345,
+          "display_value": "46.3",
+          "contribution": 0.5404100050801686,
+          "explanation": "RSI 46.3 sits between your 30/70 lines \u2014 momentum is not stretched in either direction. No directional edge.",
+          "detail": {
+            "oversold": 30.0,
+            "overbought": 70.0
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "AAPL",
+          "param_key": "ma_cross",
+          "label": "MA 20/50 crossover",
+          "layer": "stock",
+          "status": "ok",
+          "weight": 7.0,
+          "effective_weight": 11.11111111111111,
+          "signal": 0.857194060548035,
+          "raw_value": 1.924001562173408,
+          "display_value": "+1.92%",
+          "contribution": 9.524378450533723,
+          "explanation": "The 20-day average (350.93) is 1.92% above the 50-day (344.31). The last crossover was 56 sessions ago, so this trend is established. Bullish lean.",
+          "detail": {
+            "ma20": 350.9324,
+            "ma50": 344.3079,
+            "bars_since_cross": 56
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "AAPL",
+          "param_key": "macd",
+          "label": "MACD crossover",
+          "layer": "stock",
+          "status": "ok",
+          "weight": 7.0,
+          "effective_weight": 11.11111111111111,
+          "signal": -0.9394111196470503,
+          "raw_value": -0.2599521206768421,
+          "display_value": "-0.260%",
+          "contribution": -10.43790132941167,
+          "explanation": "The MACD line is below its signal line by 0.260% of price \u2014 downward momentum is currently in control. The lines crossed 2 sessions ago, which is the fresh-signal window you configured. Bearish lean.",
+          "detail": {
+            "histogram": -0.897173,
+            "bars_since_cross": 2
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "AAPL",
+          "param_key": "ma200",
+          "label": "200-day MA support/resistance",
+          "layer": "stock",
+          "status": "ok",
+          "weight": 6.0,
+          "effective_weight": 9.523809523809524,
+          "signal": 0.999568438602449,
+          "raw_value": 12.661548218239366,
+          "display_value": "+12.66%",
+          "contribution": 9.51969941526142,
+          "explanation": "Price (345.13) is 12.66% above the 200-day average (306.34), the long-term line institutions watch as support. The 200-day itself is rising (+3.14% over the past month). Bullish lean.",
+          "detail": {
+            "ma200": 306.3423,
+            "testing_level": false
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "AAPL",
+          "param_key": "volume",
+          "label": "Volume vs 30-day average",
+          "layer": "stock",
+          "status": "ok",
+          "weight": 5.0,
+          "effective_weight": 7.936507936507936,
+          "signal": -0.02518433844333003,
+          "raw_value": 0.23861660856248285,
+          "display_value": "0.24x",
+          "contribution": -0.1998757019311907,
+          "explanation": "Volume is 0.24x its 30-day average, below your 1.5x surge threshold. Price moved -2.94% over the last 5 sessions, so that participation is confirming sellers. No directional edge.",
+          "detail": {
+            "latest_volume": 11338378.0,
+            "average_volume": 47517136.666666664,
+            "move_pct": -2.939
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "AAPL",
+          "param_key": "head_shoulders",
+          "label": "Head & Shoulders",
+          "layer": "stock",
+          "status": "ok",
+          "weight": 5.0,
+          "effective_weight": 7.936507936507936,
+          "signal": 0.9215732953925071,
+          "raw_value": 1.0,
+          "display_value": "bullish \u00b7 confirmed",
+          "contribution": 7.314073772956405,
+          "explanation": "A bullish Head & Shoulders is complete \u2014 the neckline broke and the confirming higher high printed. The pattern rests on a higher low followed by a higher high, which is what makes it valid \u2014 symmetry here is 90% and is only a confidence factor. The neckline slopes in the direction of the break, so the trend was already turning before the pattern completed \u2014 a higher-quality setup. This formed inside an existing uptrend, so it reads as a continuation rather than a reversal. The measured move projects roughly 385.93. Research puts this pattern's cost-surviving edge near a 60-trading-day hold, so an expiry shorter than that is trading a horizon the evidence does not support.",
+          "detail": {
+            "direction": "bullish",
+            "state": "confirmed",
+            "completion": 1.0,
+            "quality": 0.804,
+            "symmetry": 0.903,
+            "neckline_now": 357.4784,
+            "neckline_slope": 0.789397,
+            "is_continuation": true,
+            "in_pullback": false,
+            "target": 385.9267,
+            "expected_hold_sessions": 60,
+            "pivots": {
+              "left_shoulder": {
+                "position": 722,
+                "date": "2026-10-26",
+                "price": 340.7711,
+                "kind": "low"
+              },
+              "trough_1": {
+                "position": 725,
+                "date": "2026-10-29",
+                "price": 351.1632,
+                "kind": "high"
+              },
+              "head": {
+                "position": 728,
+                "date": "2026-11-03",
+                "price": 325.083,
+                "kind": "low"
+              },
+              "trough_2": {
+                "position": 730,
+                "date": "2026-11-05",
+                "price": 355.1102,
+                "kind": "high"
+              },
+              "right_shoulder": {
+                "position": 731,
+                "date": "2026-11-06",
+                "price": 338.0431,
+                "kind": "low"
+              }
+            },
+            "notes": [
+              "The neckline slopes in the direction of the break, so the trend was already turning before the pattern completed \u2014 a higher-quality setup.",
+              "This formed inside an existing uptrend, so it reads as a continuation rather than a reversal."
+            ]
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "AAPL",
+          "param_key": "iv_rank",
+          "label": "IV Rank / Percentile",
+          "layer": "options",
+          "status": "ok",
+          "weight": 6.0,
+          "effective_weight": 9.523809523809524,
+          "signal": 0.20600015428198296,
+          "raw_value": 66.86507936507937,
+          "display_value": "67",
+          "contribution": 0.5289038114082314,
+          "explanation": "HV Rank (proxy) 67 is in the richer part of its one-year range. Since you are buying premium, you are paying up, and a volatility contraction would erode the position even if you get the direction right. Using realised volatility as a stand-in \u2014 2 of the 60 implied-volatility snapshots needed for a true IV Rank have been collected so far. This switches over automatically.",
+          "detail": {
+            "source": "hv_proxy",
+            "observations": 2,
+            "required_observations": 60,
+            "atm_iv": 22.94
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "AAPL",
+          "param_key": "vol_risk_premium",
+          "label": "Volatility risk premium",
+          "layer": "options",
+          "status": "ok",
+          "weight": 6.0,
+          "effective_weight": 9.523809523809524,
+          "signal": 0.9276587365339214,
+          "raw_value": -3.653807696943012,
+          "display_value": "-3.7pts",
+          "contribution": 2.3817566697902595,
+          "explanation": "Implied volatility is 22.9% against 26.6% realised over 21 sessions \u2014 a spread of -3.7 points versus a typical 4.0. You are paying less than the usual premium for exposure to a stock that has been moving more than its options imply. That is the favourable side of this trade for a buyer.",
+          "detail": {
+            "implied_vol": 22.94,
+            "realised_vol": 26.59,
+            "spread": -3.65,
+            "normal_premium": 4.0,
+            "posture": "buy"
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "AAPL",
+          "param_key": "dte_fit",
+          "label": "Days-to-expiration fit",
+          "layer": "options",
+          "status": "ok",
+          "weight": 4.0,
+          "effective_weight": 6.349206349206349,
+          "signal": 0.32053052101554125,
+          "raw_value": 106.0,
+          "display_value": "106d",
+          "contribution": 0.5486397646276366,
+          "explanation": "The best available expiry is 106 days out \u2014 16 days longer than your 45-90 days window. More time, but more premium paid for it.",
+          "detail": {
+            "target_low": 45,
+            "target_high": 90,
+            "expiry": "2027-03-19"
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "AAPL",
+          "param_key": "delta_fit",
+          "label": "Delta proximity to target",
+          "layer": "options",
+          "status": "ok",
+          "weight": 5.0,
+          "effective_weight": 7.936507936507936,
+          "signal": 1.0,
+          "raw_value": 0.5261766815559573,
+          "display_value": "+0.53",
+          "contribution": 2.139576922695902,
+          "explanation": "The 350.00 call has a delta of 0.53, inside your 0.45-0.60 target band, so it gets full credit. Delta is computed with Black-Scholes from the chain's 28.1% implied volatility, because yfinance does not publish greeks.",
+          "detail": {
+            "target_low": 0.45,
+            "target_high": 0.6,
+            "contract": "AAPL270319C00350000"
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "AAPL",
+          "param_key": "earnings",
+          "label": "Earnings-date proximity",
+          "layer": "options",
+          "status": "ok",
+          "weight": 4.0,
+          "effective_weight": 6.349206349206349,
+          "signal": 0.006329715427485747,
+          "raw_value": 37.0,
+          "display_value": "37d",
+          "contribution": 0.010834330444704584,
+          "explanation": "Earnings are 37 trading sessions away (28 Jan 2027), away from your 10-session sweet spot, so the volatility-expansion tailwind is weaker.",
+          "detail": {
+            "earnings_date": "2027-01-28",
+            "posture": "buy"
+          }
+        }
+      ],
+      "forward_returns": []
+    },
+    {
+      "run_id": 2,
+      "symbol": "GOOGL",
+      "rank": 3,
+      "composite": 21.035420386244382,
+      "direction": "put",
+      "direction_label": "Put lean",
+      "conviction": 0.2621439225965758,
+      "net_signal": -0.2621439225965758,
+      "spot": 291.7200012207031,
+      "dollar_volume": 12015290301.699703,
+      "completeness": "11/11",
+      "tie_break_note": null,
+      "contract": {
+        "contract_symbol": "GOOGL270319P00305000",
+        "kind": "put",
+        "strike": 305.0,
+        "expiry": "2027-03-19",
+        "dte": 106,
+        "bid": 28.5,
+        "ask": 29.7,
+        "mid": 29.1,
+        "spread_pct": 4.1237113402061825,
+        "open_interest": 2734.0,
+        "volume": 4.0,
+        "implied_volatility": 0.34775432525634764,
+        "delta": -0.5307718619440255
+      },
+      "options_notes": [
+        "Skipped 10 expiry/expiries that would close before the ~60-session hold this setup is expected to need."
+      ],
+      "parameters": [
+        {
+          "run_id": 2,
+          "symbol": "GOOGL",
+          "param_key": "rsi",
+          "label": "RSI (14)",
+          "layer": "stock",
+          "status": "ok",
+          "weight": 8.0,
+          "effective_weight": 12.698412698412698,
+          "signal": 0.011025474994642837,
+          "raw_value": 49.00908772727448,
+          "display_value": "49.0",
+          "contribution": -0.14000603167800427,
+          "explanation": "RSI 49.0 sits between your 30/70 lines \u2014 momentum is not stretched in either direction. No directional edge.",
+          "detail": {
+            "oversold": 30.0,
+            "overbought": 70.0
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "GOOGL",
+          "param_key": "ma_cross",
+          "label": "MA 20/50 crossover",
+          "layer": "stock",
+          "status": "ok",
+          "weight": 7.0,
+          "effective_weight": 11.11111111111111,
+          "signal": -0.9999829199537923,
+          "raw_value": -8.753053728551821,
+          "display_value": "-8.75%",
+          "contribution": 11.110921332819913,
+          "explanation": "The 20-day average (285.14) is 8.75% below the 50-day (312.49). The last crossover was 27 sessions ago, so this trend is established. Bearish lean.",
+          "detail": {
+            "ma20": 285.1405,
+            "ma50": 312.4932,
+            "bars_since_cross": 27
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "GOOGL",
+          "param_key": "macd",
+          "label": "MACD crossover",
+          "layer": "stock",
+          "status": "ok",
+          "weight": 7.0,
+          "effective_weight": 11.11111111111111,
+          "signal": 0.9999998738469746,
+          "raw_value": 1.2434187972992239,
+          "display_value": "+1.243%",
+          "contribution": -11.11110970941083,
+          "explanation": "The MACD line is above its signal line by 1.243% of price \u2014 upward momentum is currently in control. The lines crossed 7 sessions ago, which is the fresh-signal window you configured. Bullish lean.",
+          "detail": {
+            "histogram": 3.627301,
+            "bars_since_cross": 7
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "GOOGL",
+          "param_key": "ma200",
+          "label": "200-day MA support/resistance",
+          "layer": "stock",
+          "status": "ok",
+          "weight": 6.0,
+          "effective_weight": 9.523809523809524,
+          "signal": -0.9996773543955237,
+          "raw_value": -13.097912822420362,
+          "display_value": "-13.10%",
+          "contribution": 9.520736708528798,
+          "explanation": "Price (291.72) is 13.10% below the 200-day average (335.69), which now sits overhead as resistance. The 200-day itself is falling (-1.22% over the past month). Bearish lean.",
+          "detail": {
+            "ma200": 335.6881,
+            "testing_level": false
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "GOOGL",
+          "param_key": "volume",
+          "label": "Volume vs 30-day average",
+          "layer": "stock",
+          "status": "ok",
+          "weight": 5.0,
+          "effective_weight": 7.936507936507936,
+          "signal": 0.02622224792727893,
+          "raw_value": 0.1527138973534518,
+          "display_value": "0.15x",
+          "contribution": -0.208113078787928,
+          "explanation": "Volume is 0.15x its 30-day average, below your 1.5x surge threshold. Price moved +6.82% over the last 5 sessions, so that participation is confirming buyers. No directional edge.",
+          "detail": {
+            "latest_volume": 6466896.0,
+            "average_volume": 42346480.0,
+            "move_pct": 6.818
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "GOOGL",
+          "param_key": "head_shoulders",
+          "label": "Head & Shoulders",
+          "layer": "stock",
+          "status": "ok",
+          "weight": 5.0,
+          "effective_weight": 7.936507936507936,
+          "signal": -0.8365677298285107,
+          "raw_value": 1.0,
+          "display_value": "bearish \u00b7 confirmed",
+          "contribution": 6.6394264272104015,
+          "explanation": "A bearish Head & Shoulders is complete \u2014 the neckline broke and the confirming lower low printed. The pattern rests on a lower high followed by a lower low, which is what makes it valid \u2014 symmetry here is 93% and is only a confidence factor. This formed inside an existing downtrend, so it reads as a continuation rather than a reversal. The measured move projects roughly 271.25. Research puts this pattern's cost-surviving edge near a 60-trading-day hold, so an expiry shorter than that is trading a horizon the evidence does not support.",
+          "detail": {
+            "direction": "bearish",
+            "state": "confirmed",
+            "completion": 1.0,
+            "quality": 0.591,
+            "symmetry": 0.925,
+            "neckline_now": 337.3299,
+            "neckline_slope": 0.383596,
+            "is_continuation": true,
+            "in_pullback": false,
+            "target": 271.247,
+            "expected_hold_sessions": 60,
+            "pivots": {
+              "left_shoulder": {
+                "position": 653,
+                "date": "2026-07-20",
+                "price": 359.4489,
+                "kind": "high"
+              },
+              "trough_1": {
+                "position": 656,
+                "date": "2026-07-23",
+                "price": 314.6977,
+                "kind": "low"
+              },
+              "head": {
+                "position": 665,
+                "date": "2026-08-05",
+                "price": 384.233,
+                "kind": "high"
+              },
+              "trough_2": {
+                "position": 690,
+                "date": "2026-09-10",
+                "price": 327.74,
+                "kind": "low"
+              },
+              "right_shoulder": {
+                "position": 698,
+                "date": "2026-09-22",
+                "price": 364.17,
+                "kind": "high"
+              }
+            },
+            "notes": [
+              "This formed inside an existing downtrend, so it reads as a continuation rather than a reversal."
+            ]
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "GOOGL",
+          "param_key": "iv_rank",
+          "label": "IV Rank / Percentile",
+          "layer": "options",
+          "status": "ok",
+          "weight": 6.0,
+          "effective_weight": 9.523809523809524,
+          "signal": 0.053503719147275884,
+          "raw_value": 85.91269841269842,
+          "display_value": "86",
+          "contribution": 0.13357785534068972,
+          "explanation": "HV Rank (proxy) 86 is in the richer part of its one-year range. Since you are buying premium, you are paying up, and a volatility contraction would erode the position even if you get the direction right. Using realised volatility as a stand-in \u2014 1 of the 60 implied-volatility snapshots needed for a true IV Rank have been collected so far. This switches over automatically.",
+          "detail": {
+            "source": "hv_proxy",
+            "observations": 1,
+            "required_observations": 60,
+            "atm_iv": 36.05
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "GOOGL",
+          "param_key": "vol_risk_premium",
+          "label": "Volatility risk premium",
+          "layer": "options",
+          "status": "ok",
+          "weight": 6.0,
+          "effective_weight": 9.523809523809524,
+          "signal": 0.9908974028969003,
+          "raw_value": -10.07015369407248,
+          "display_value": "-10.1pts",
+          "contribution": 2.473883162725267,
+          "explanation": "Implied volatility is 36.0% against 46.1% realised over 21 sessions \u2014 a spread of -10.1 points versus a typical 4.0. You are paying less than the usual premium for exposure to a stock that has been moving more than its options imply. That is the favourable side of this trade for a buyer.",
+          "detail": {
+            "implied_vol": 36.05,
+            "realised_vol": 46.12,
+            "spread": -10.07,
+            "normal_premium": 4.0,
+            "posture": "buy"
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "GOOGL",
+          "param_key": "dte_fit",
+          "label": "Days-to-expiration fit",
+          "layer": "options",
+          "status": "ok",
+          "weight": 4.0,
+          "effective_weight": 6.349206349206349,
+          "signal": 0.32053052101554125,
+          "raw_value": 106.0,
+          "display_value": "106d",
+          "contribution": 0.5334928767678613,
+          "explanation": "The best available expiry is 106 days out \u2014 16 days longer than your 45-90 days window. More time, but more premium paid for it.",
+          "detail": {
+            "target_low": 45,
+            "target_high": 90,
+            "expiry": "2027-03-19"
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "GOOGL",
+          "param_key": "delta_fit",
+          "label": "Delta proximity to target",
+          "layer": "options",
+          "status": "ok",
+          "weight": 5.0,
+          "effective_weight": 7.936507936507936,
+          "signal": 1.0,
+          "raw_value": 0.5307718619440255,
+          "display_value": "-0.53",
+          "contribution": 2.080507322195046,
+          "explanation": "The 305.00 put has a delta of 0.53, inside your 0.45-0.60 target band, so it gets full credit. Delta is computed with Black-Scholes from the chain's 34.8% implied volatility, because yfinance does not publish greeks.",
+          "detail": {
+            "target_low": 0.45,
+            "target_high": 0.6,
+            "contract": "GOOGL270319P00305000"
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "GOOGL",
+          "param_key": "earnings",
+          "label": "Earnings-date proximity",
+          "layer": "options",
+          "status": "ok",
+          "weight": 4.0,
+          "effective_weight": 6.349206349206349,
+          "signal": 0.0012638266822766141,
+          "raw_value": 41.0,
+          "display_value": "41d",
+          "contribution": 0.0021035205331695742,
+          "explanation": "Earnings are 41 trading sessions away (03 Feb 2027), away from your 10-session sweet spot, so the volatility-expansion tailwind is weaker.",
+          "detail": {
+            "earnings_date": "2027-02-03",
+            "posture": "buy"
+          }
+        }
+      ],
+      "forward_returns": []
+    },
+    {
+      "run_id": 2,
+      "symbol": "AMZN",
+      "rank": 4,
+      "composite": 19.322121586352278,
+      "direction": "call",
+      "direction_label": "Call lean",
+      "conviction": 0.24110008877020847,
+      "net_signal": 0.24110008877020847,
+      "spot": 258.8500061035156,
+      "dollar_volume": 12620745247.683123,
+      "completeness": "11/11",
+      "tie_break_note": null,
+      "contract": {
+        "contract_symbol": "AMZN270319C00265000",
+        "kind": "call",
+        "strike": 265.0,
+        "expiry": "2027-03-19",
+        "dte": 106,
+        "bid": 18.55,
+        "ask": 19.0,
+        "mid": 18.775,
+        "spread_pct": 2.3968042609853493,
+        "open_interest": 3812.0,
+        "volume": 97.0,
+        "implied_volatility": 0.3873657455444336,
+        "delta": 0.520621115108391
+      },
+      "options_notes": [
+        "Skipped 10 expiry/expiries that would close before the ~60-session hold this setup is expected to need."
+      ],
+      "parameters": [
+        {
+          "run_id": 2,
+          "symbol": "AMZN",
+          "param_key": "rsi",
+          "label": "RSI (14)",
+          "layer": "stock",
+          "status": "ok",
+          "weight": 8.0,
+          "effective_weight": 12.698412698412698,
+          "signal": -0.012102429730475556,
+          "raw_value": 51.086902520276766,
+          "display_value": "51.1",
+          "contribution": -0.15368164737111817,
+          "explanation": "RSI 51.1 sits between your 30/70 lines \u2014 momentum is not stretched in either direction. No directional edge.",
+          "detail": {
+            "oversold": 30.0,
+            "overbought": 70.0
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "AMZN",
+          "param_key": "ma_cross",
+          "label": "MA 20/50 crossover",
+          "layer": "stock",
+          "status": "ok",
+          "weight": 7.0,
+          "effective_weight": 11.11111111111111,
+          "signal": 0.7789284920124466,
+          "raw_value": 1.5639602073849037,
+          "display_value": "+1.56%",
+          "contribution": 8.654761022360518,
+          "explanation": "The 20-day average (259.70) is 1.56% above the 50-day (255.70). The last crossover was 25 sessions ago, so this trend is established. Bullish lean.",
+          "detail": {
+            "ma20": 259.696,
+            "ma50": 255.697,
+            "bars_since_cross": 25
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "AMZN",
+          "param_key": "macd",
+          "label": "MACD crossover",
+          "layer": "stock",
+          "status": "ok",
+          "weight": 7.0,
+          "effective_weight": 11.11111111111111,
+          "signal": 0.39046954034730463,
+          "raw_value": 0.0618530884051578,
+          "display_value": "+0.062%",
+          "contribution": 4.338550448303384,
+          "explanation": "The MACD line is above its signal line by 0.062% of price \u2014 upward momentum is currently in control. The lines crossed 1 session ago, which is the fresh-signal window you configured. Bullish lean.",
+          "detail": {
+            "histogram": 0.160107,
+            "bars_since_cross": 1
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "AMZN",
+          "param_key": "ma200",
+          "label": "200-day MA support/resistance",
+          "layer": "stock",
+          "status": "ok",
+          "weight": 6.0,
+          "effective_weight": 9.523809523809524,
+          "signal": 0.9166708093661668,
+          "raw_value": 4.703319136447432,
+          "display_value": "+4.70%",
+          "contribution": 8.730198184439685,
+          "explanation": "Price (258.85) is 4.70% above the 200-day average (247.22), the long-term line institutions watch as support. The 200-day itself is rising (+1.53% over the past month). Bullish lean.",
+          "detail": {
+            "ma200": 247.2224,
+            "testing_level": false
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "AMZN",
+          "param_key": "volume",
+          "label": "Volume vs 30-day average",
+          "layer": "stock",
+          "status": "ok",
+          "weight": 5.0,
+          "effective_weight": 7.936507936507936,
+          "signal": 0.03122768770190969,
+          "raw_value": 0.22715262081888998,
+          "display_value": "0.23x",
+          "contribution": 0.24783879128499753,
+          "explanation": "Volume is 0.23x its 30-day average, below your 1.5x surge threshold. Price moved +5.90% over the last 5 sessions, so that participation is confirming buyers. No directional edge.",
+          "detail": {
+            "latest_volume": 11368311.0,
+            "average_volume": 50047016.666666664,
+            "move_pct": 5.899
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "AMZN",
+          "param_key": "head_shoulders",
+          "label": "Head & Shoulders",
+          "layer": "stock",
+          "status": "ok",
+          "weight": 5.0,
+          "effective_weight": 7.936507936507936,
+          "signal": -0.9166653420226165,
+          "raw_value": 1.0,
+          "display_value": "bearish \u00b7 confirmed",
+          "contribution": -7.275121762084257,
+          "explanation": "A bearish Head & Shoulders is complete \u2014 the neckline broke and the confirming lower low printed. The pattern rests on a lower high followed by a lower low, which is what makes it valid \u2014 symmetry here is 96% and is only a confidence factor. The neckline slopes in the direction of the break, so the trend was already turning before the pattern completed \u2014 a higher-quality setup. Volume on the break ran 1.6x its 30-day average. Treat that as mild support only \u2014 research associates the volume spike at pattern completion with crowding rather than confirmation. The measured move projects roughly 233.31. Research puts this pattern's cost-surviving edge near a 60-trading-day hold, so an expiry shorter than that is trading a horizon the evidence does not support.",
+          "detail": {
+            "direction": "bearish",
+            "state": "confirmed",
+            "completion": 1.0,
+            "quality": 0.792,
+            "symmetry": 0.96,
+            "neckline_now": 250.7643,
+            "neckline_slope": -0.647143,
+            "is_continuation": false,
+            "in_pullback": false,
+            "target": 233.3071,
+            "expected_hold_sessions": 60,
+            "pivots": {
+              "left_shoulder": {
+                "position": 730,
+                "date": "2026-11-05",
+                "price": 273.23,
+                "kind": "high"
+              },
+              "trough_1": {
+                "position": 731,
+                "date": "2026-11-06",
+                "price": 258.53,
+                "kind": "low"
+              },
+              "head": {
+                "position": 732,
+                "date": "2026-11-09",
+                "price": 275.34,
+                "kind": "high"
+              },
+              "trough_2": {
+                "position": 738,
+                "date": "2026-11-17",
+                "price": 254.0,
+                "kind": "low"
+              },
+              "right_shoulder": {
+                "position": 740,
+                "date": "2026-11-19",
+                "price": 274.0,
+                "kind": "high"
+              }
+            },
+            "notes": [
+              "The neckline slopes in the direction of the break, so the trend was already turning before the pattern completed \u2014 a higher-quality setup.",
+              "Volume on the break ran 1.6x its 30-day average. Treat that as mild support only \u2014 research associates the volume spike at pattern completion with crowding rather than confirmation."
+            ]
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "AMZN",
+          "param_key": "iv_rank",
+          "label": "IV Rank / Percentile",
+          "layer": "options",
+          "status": "ok",
+          "weight": 6.0,
+          "effective_weight": 9.523809523809524,
+          "signal": 0.04200780779368316,
+          "raw_value": 89.08730158730158,
+          "display_value": "89",
+          "contribution": 0.09645796369617968,
+          "explanation": "HV Rank (proxy) 89 is in the richer part of its one-year range. Since you are buying premium, you are paying up, and a volatility contraction would erode the position even if you get the direction right. Using realised volatility as a stand-in \u2014 1 of the 60 implied-volatility snapshots needed for a true IV Rank have been collected so far. This switches over automatically.",
+          "detail": {
+            "source": "hv_proxy",
+            "observations": 1,
+            "required_observations": 60,
+            "atm_iv": 34.17
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "AMZN",
+          "param_key": "vol_risk_premium",
+          "label": "Volatility risk premium",
+          "layer": "options",
+          "status": "ok",
+          "weight": 6.0,
+          "effective_weight": 9.523809523809524,
+          "signal": 0.9919515066918341,
+          "raw_value": -10.442567943444864,
+          "display_value": "-10.4pts",
+          "contribution": 2.2777104411346976,
+          "explanation": "Implied volatility is 34.2% against 44.6% realised over 21 sessions \u2014 a spread of -10.4 points versus a typical 4.0. You are paying less than the usual premium for exposure to a stock that has been moving more than its options imply. That is the favourable side of this trade for a buyer.",
+          "detail": {
+            "implied_vol": 34.17,
+            "realised_vol": 44.61,
+            "spread": -10.44,
+            "normal_premium": 4.0,
+            "posture": "buy"
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "AMZN",
+          "param_key": "dte_fit",
+          "label": "Days-to-expiration fit",
+          "layer": "options",
+          "status": "ok",
+          "weight": 4.0,
+          "effective_weight": 6.349206349206349,
+          "signal": 0.32053052101554125,
+          "raw_value": 106.0,
+          "display_value": "106d",
+          "contribution": 0.4906662671137026,
+          "explanation": "The best available expiry is 106 days out \u2014 16 days longer than your 45-90 days window. More time, but more premium paid for it.",
+          "detail": {
+            "target_low": 45,
+            "target_high": 90,
+            "expiry": "2027-03-19"
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "AMZN",
+          "param_key": "delta_fit",
+          "label": "Delta proximity to target",
+          "layer": "options",
+          "status": "ok",
+          "weight": 5.0,
+          "effective_weight": 7.936507936507936,
+          "signal": 1.0,
+          "raw_value": 0.520621115108391,
+          "display_value": "+0.52",
+          "contribution": 1.9134927680175273,
+          "explanation": "The 265.00 call has a delta of 0.52, inside your 0.45-0.60 target band, so it gets full credit. Delta is computed with Black-Scholes from the chain's 38.7% implied volatility, because yfinance does not publish greeks.",
+          "detail": {
+            "target_low": 0.45,
+            "target_high": 0.6,
+            "contract": "AMZN270319C00265000"
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "AMZN",
+          "param_key": "earnings",
+          "label": "Earnings-date proximity",
+          "layer": "options",
+          "status": "ok",
+          "weight": 4.0,
+          "effective_weight": 6.349206349206349,
+          "signal": 0.0008159878350721483,
+          "raw_value": 42.0,
+          "display_value": "42d",
+          "contribution": 0.0012491094569606676,
+          "explanation": "Earnings are 42 trading sessions away (04 Feb 2027), away from your 10-session sweet spot, so the volatility-expansion tailwind is weaker.",
+          "detail": {
+            "earnings_date": "2027-02-04",
+            "posture": "buy"
+          }
+        }
+      ],
+      "forward_returns": []
+    },
+    {
+      "run_id": 2,
+      "symbol": "MSFT",
+      "rank": 5,
+      "composite": 18.15072967052064,
+      "direction": "put",
+      "direction_label": "Put lean",
+      "conviction": 0.22523658920439177,
+      "net_signal": -0.22523658920439177,
+      "spot": 467.19000244140625,
+      "dollar_volume": 14225955871.92487,
+      "completeness": "11/11",
+      "tie_break_note": null,
+      "contract": {
+        "contract_symbol": "MSFT270319P00490000",
+        "kind": "put",
+        "strike": 490.0,
+        "expiry": "2027-03-19",
+        "dte": 106,
+        "bid": 43.25,
+        "ask": 44.85,
+        "mid": 44.05,
+        "spread_pct": 3.632236095346201,
+        "open_interest": 3975.0,
+        "volume": 10.0,
+        "implied_volatility": 0.31214066772460936,
+        "delta": -0.549756020953037
+      },
+      "options_notes": [
+        "Skipped 10 expiry/expiries that would close before the ~60-session hold this setup is expected to need."
+      ],
+      "parameters": [
+        {
+          "run_id": 2,
+          "symbol": "MSFT",
+          "param_key": "rsi",
+          "label": "RSI (14)",
+          "layer": "stock",
+          "status": "ok",
+          "weight": 8.0,
+          "effective_weight": 12.698412698412698,
+          "signal": 0.41882120798446154,
+          "raw_value": 31.922567406150023,
+          "display_value": "31.9",
+          "contribution": -5.318364545834432,
+          "explanation": "RSI 31.9 is approaching your oversold line of 30 without having reached it \u2014 the selling is persistent but not yet at the level you flagged. Bullish lean.",
+          "detail": {
+            "oversold": 30.0,
+            "overbought": 70.0
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "MSFT",
+          "param_key": "ma_cross",
+          "label": "MA 20/50 crossover",
+          "layer": "stock",
+          "status": "ok",
+          "weight": 7.0,
+          "effective_weight": 11.11111111111111,
+          "signal": -0.9173923517585638,
+          "raw_value": -2.3584643413589186,
+          "display_value": "-2.36%",
+          "contribution": 10.193248352872931,
+          "explanation": "The 20-day average (504.80) is 2.36% below the 50-day (516.99). That death cross happened 6 sessions ago, so the trend change is recent. Bearish lean.",
+          "detail": {
+            "ma20": 504.7958,
+            "ma50": 516.9888,
+            "bars_since_cross": 6
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "MSFT",
+          "param_key": "macd",
+          "label": "MACD crossover",
+          "layer": "stock",
+          "status": "ok",
+          "weight": 7.0,
+          "effective_weight": 11.11111111111111,
+          "signal": -0.9999696940942087,
+          "raw_value": -0.8322974985996698,
+          "display_value": "-0.832%",
+          "contribution": 11.11077437882454,
+          "explanation": "The MACD line is below its signal line by 0.832% of price \u2014 downward momentum is currently in control. Bearish lean.",
+          "detail": {
+            "histogram": -3.888411,
+            "bars_since_cross": 16
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "MSFT",
+          "param_key": "ma200",
+          "label": "200-day MA support/resistance",
+          "layer": "stock",
+          "status": "ok",
+          "weight": 6.0,
+          "effective_weight": 9.523809523809524,
+          "signal": 0.9201106718671002,
+          "raw_value": 4.76924373960277,
+          "display_value": "+4.77%",
+          "contribution": -8.762958779686668,
+          "explanation": "Price (467.19) is 4.77% above the 200-day average (445.92), the long-term line institutions watch as support. The 200-day itself is rising (+1.97% over the past month). Bullish lean.",
+          "detail": {
+            "ma200": 445.9229,
+            "testing_level": false
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "MSFT",
+          "param_key": "volume",
+          "label": "Volume vs 30-day average",
+          "layer": "stock",
+          "status": "ok",
+          "weight": 5.0,
+          "effective_weight": 7.936507936507936,
+          "signal": -0.02818391887935176,
+          "raw_value": 0.20738070017193905,
+          "display_value": "0.21x",
+          "contribution": 0.2236818958678711,
+          "explanation": "Volume is 0.21x its 30-day average, below your 1.5x surge threshold. Price moved -4.64% over the last 5 sessions, so that participation is confirming sellers. No directional edge.",
+          "detail": {
+            "latest_volume": 5801482.0,
+            "average_volume": 27975033.333333332,
+            "move_pct": -4.641
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "MSFT",
+          "param_key": "head_shoulders",
+          "label": "Head & Shoulders",
+          "layer": "stock",
+          "status": "ok",
+          "weight": 5.0,
+          "effective_weight": 7.936507936507936,
+          "signal": -0.7735540338958029,
+          "raw_value": 1.0,
+          "display_value": "bearish \u00b7 confirmed",
+          "contribution": 6.1393177293317684,
+          "explanation": "A bearish Head & Shoulders is complete \u2014 the neckline broke and the confirming lower low printed. The pattern rests on a lower high followed by a lower low, which is what makes it valid \u2014 symmetry here is 84% and is only a confidence factor. The measured move projects roughly 493.71. Research puts this pattern's cost-surviving edge near a 60-trading-day hold, so an expiry shorter than that is trading a horizon the evidence does not support.",
+          "detail": {
+            "direction": "bearish",
+            "state": "confirmed",
+            "completion": 1.0,
+            "quality": 0.434,
+            "symmetry": 0.843,
+            "neckline_now": 538.0631,
+            "neckline_slope": 4.868099,
+            "is_continuation": false,
+            "in_pullback": false,
+            "target": 493.7137,
+            "expected_hold_sessions": 60,
+            "pivots": {
+              "left_shoulder": {
+                "position": 725,
+                "date": "2026-10-29",
+                "price": 540.2463,
+                "kind": "high"
+              },
+              "trough_1": {
+                "position": 727,
+                "date": "2026-11-02",
+                "price": 503.9864,
+                "kind": "low"
+              },
+              "head": {
+                "position": 729,
+                "date": "2026-11-04",
+                "price": 558.072,
+                "kind": "high"
+              },
+              "trough_2": {
+                "position": 731,
+                "date": "2026-11-06",
+                "price": 523.4588,
+                "kind": "low"
+              },
+              "right_shoulder": {
+                "position": 732,
+                "date": "2026-11-09",
+                "price": 547.2229,
+                "kind": "high"
+              }
+            },
+            "notes": []
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "MSFT",
+          "param_key": "iv_rank",
+          "label": "IV Rank / Percentile",
+          "layer": "options",
+          "status": "ok",
+          "weight": 6.0,
+          "effective_weight": 9.523809523809524,
+          "signal": 0.20085608675050745,
+          "raw_value": 67.26190476190476,
+          "display_value": "67",
+          "contribution": 0.4308584752440545,
+          "explanation": "HV Rank (proxy) 67 is in the richer part of its one-year range. Since you are buying premium, you are paying up, and a volatility contraction would erode the position even if you get the direction right. Using realised volatility as a stand-in \u2014 1 of the 60 implied-volatility snapshots needed for a true IV Rank have been collected so far. This switches over automatically.",
+          "detail": {
+            "source": "hv_proxy",
+            "observations": 1,
+            "required_observations": 60,
+            "atm_iv": 34.12
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "MSFT",
+          "param_key": "vol_risk_premium",
+          "label": "Volatility risk premium",
+          "layer": "options",
+          "status": "ok",
+          "weight": 6.0,
+          "effective_weight": 9.523809523809524,
+          "signal": 0.8741361757922459,
+          "raw_value": -1.8141068264250677,
+          "display_value": "-1.8pts",
+          "contribution": 1.8751185784344386,
+          "explanation": "Implied volatility is 34.1% against 35.9% realised over 21 sessions \u2014 a spread of -1.8 points versus a typical 4.0. You are paying less than the usual premium for exposure to a stock that has been moving more than its options imply. That is the favourable side of this trade for a buyer.",
+          "detail": {
+            "implied_vol": 34.12,
+            "realised_vol": 35.93,
+            "spread": -1.81,
+            "normal_premium": 4.0,
+            "posture": "buy"
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "MSFT",
+          "param_key": "dte_fit",
+          "label": "Days-to-expiration fit",
+          "layer": "options",
+          "status": "ok",
+          "weight": 4.0,
+          "effective_weight": 6.349206349206349,
+          "signal": 0.32053052101554125,
+          "raw_value": 106.0,
+          "display_value": "106d",
+          "contribution": 0.458382230409188,
+          "explanation": "The best available expiry is 106 days out \u2014 16 days longer than your 45-90 days window. More time, but more premium paid for it.",
+          "detail": {
+            "target_low": 45,
+            "target_high": 90,
+            "expiry": "2027-03-19"
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "MSFT",
+          "param_key": "delta_fit",
+          "label": "Delta proximity to target",
+          "layer": "options",
+          "status": "ok",
+          "weight": 5.0,
+          "effective_weight": 7.936507936507936,
+          "signal": 1.0,
+          "raw_value": 0.549756020953037,
+          "display_value": "-0.55",
+          "contribution": 1.787591977812633,
+          "explanation": "The 490.00 put has a delta of 0.55, inside your 0.45-0.60 target band, so it gets full credit. Delta is computed with Black-Scholes from the chain's 31.2% implied volatility, because yfinance does not publish greeks.",
+          "detail": {
+            "target_low": 0.45,
+            "target_high": 0.6,
+            "contract": "MSFT270319P00490000"
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "MSFT",
+          "param_key": "earnings",
+          "label": "Earnings-date proximity",
+          "layer": "options",
+          "status": "ok",
+          "weight": 4.0,
+          "effective_weight": 6.349206349206349,
+          "signal": 0.009145947038427879,
+          "raw_value": 36.0,
+          "display_value": "36d",
+          "contribution": 0.013079377244314308,
+          "explanation": "Earnings are 36 trading sessions away (27 Jan 2027), away from your 10-session sweet spot, so the volatility-expansion tailwind is weaker.",
+          "detail": {
+            "earnings_date": "2027-01-27",
+            "posture": "buy"
+          }
+        }
+      ],
+      "forward_returns": []
+    },
+    {
+      "run_id": 2,
+      "symbol": "NVDA",
+      "rank": 6,
+      "composite": 17.977961744513017,
+      "direction": "put",
+      "direction_label": "Put lean",
+      "conviction": 0.2247135071538467,
+      "net_signal": -0.2247135071538467,
+      "spot": 151.2100067138672,
+      "dollar_volume": 46793723925.22895,
+      "completeness": "11/11",
+      "tie_break_note": null,
+      "contract": {
+        "contract_symbol": "NVDA270319P00160000",
+        "kind": "put",
+        "strike": 160.0,
+        "expiry": "2027-03-19",
+        "dte": 106,
+        "bid": 21.75,
+        "ask": 21.9,
+        "mid": 21.825,
+        "spread_pct": 0.687285223367691,
+        "open_interest": 33489.0,
+        "volume": 560.0,
+        "implied_volatility": 0.5102588037109376,
+        "delta": -0.5090091272916686
+      },
+      "options_notes": [
+        "Skipped 10 expiry/expiries that would close before the ~60-session hold this setup is expected to need."
+      ],
+      "parameters": [
+        {
+          "run_id": 2,
+          "symbol": "NVDA",
+          "param_key": "rsi",
+          "label": "RSI (14)",
+          "layer": "stock",
+          "status": "ok",
+          "weight": 8.0,
+          "effective_weight": 12.698412698412698,
+          "signal": 0.16251358819455938,
+          "raw_value": 39.56734256690416,
+          "display_value": "39.6",
+          "contribution": -2.0636646119944047,
+          "explanation": "RSI 39.6 is approaching your oversold line of 30 without having reached it \u2014 the selling is persistent but not yet at the level you flagged. Mildly bullish.",
+          "detail": {
+            "oversold": 30.0,
+            "overbought": 70.0
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "NVDA",
+          "param_key": "ma_cross",
+          "label": "MA 20/50 crossover",
+          "layer": "stock",
+          "status": "ok",
+          "weight": 7.0,
+          "effective_weight": 11.11111111111111,
+          "signal": -0.9999999999783907,
+          "raw_value": -18.938283802752316,
+          "display_value": "-18.94%",
+          "contribution": 11.111111110871008,
+          "explanation": "The 20-day average (159.02) is 18.94% below the 50-day (196.17). The last crossover was 23 sessions ago, so this trend is established. Bearish lean.",
+          "detail": {
+            "ma20": 159.0206,
+            "ma50": 196.1722,
+            "bars_since_cross": 23
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "NVDA",
+          "param_key": "macd",
+          "label": "MACD crossover",
+          "layer": "stock",
+          "status": "ok",
+          "weight": 7.0,
+          "effective_weight": 11.11111111111111,
+          "signal": 0.9999997526142046,
+          "raw_value": 1.192909788822414,
+          "display_value": "+1.193%",
+          "contribution": -11.111108362380051,
+          "explanation": "The MACD line is above its signal line by 1.193% of price \u2014 upward momentum is currently in control. The lines crossed 3 sessions ago, which is the fresh-signal window you configured. Bullish lean.",
+          "detail": {
+            "histogram": 1.803799,
+            "bars_since_cross": 3
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "NVDA",
+          "param_key": "ma200",
+          "label": "200-day MA support/resistance",
+          "layer": "stock",
+          "status": "ok",
+          "weight": 6.0,
+          "effective_weight": 9.523809523809524,
+          "signal": -0.9999998872943646,
+          "raw_value": -25.0374503064684,
+          "display_value": "-25.04%",
+          "contribution": 9.52380845042252,
+          "explanation": "Price (151.21) is 25.04% below the 200-day average (201.71), which now sits overhead as resistance. The 200-day itself is falling (-1.23% over the past month). Bearish lean.",
+          "detail": {
+            "ma200": 201.7141,
+            "testing_level": false
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "NVDA",
+          "param_key": "volume",
+          "label": "Volume vs 30-day average",
+          "layer": "stock",
+          "status": "ok",
+          "weight": 5.0,
+          "effective_weight": 7.936507936507936,
+          "signal": 0.020888359371195285,
+          "raw_value": 0.36957170224243924,
+          "display_value": "0.37x",
+          "contribution": -0.1657806299301213,
+          "explanation": "Volume is 0.37x its 30-day average, below your 1.5x surge threshold. Price moved +1.44% over the last 5 sessions, so that participation is confirming buyers. No directional edge.",
+          "detail": {
+            "latest_volume": 104551056.0,
+            "average_volume": 282897893.3333333,
+            "move_pct": 1.441
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "NVDA",
+          "param_key": "head_shoulders",
+          "label": "Head & Shoulders",
+          "layer": "stock",
+          "status": "ok",
+          "weight": 5.0,
+          "effective_weight": 7.936507936507936,
+          "signal": -0.7887325437886268,
+          "raw_value": 1.0,
+          "display_value": "bearish \u00b7 confirmed",
+          "contribution": 6.2597820935605295,
+          "explanation": "A bearish Head & Shoulders is complete \u2014 the neckline broke and the confirming lower low printed. The pattern rests on a lower high followed by a lower low, which is what makes it valid \u2014 symmetry here is 61% and is only a confidence factor. This formed inside an existing downtrend, so it reads as a continuation rather than a reversal. The measured move projects roughly 182.42. Research puts this pattern's cost-surviving edge near a 60-trading-day hold, so an expiry shorter than that is trading a horizon the evidence does not support.",
+          "detail": {
+            "direction": "bearish",
+            "state": "confirmed",
+            "completion": 1.0,
+            "quality": 0.472,
+            "symmetry": 0.608,
+            "neckline_now": 214.3154,
+            "neckline_slope": 0.134634,
+            "is_continuation": true,
+            "in_pullback": false,
+            "target": 182.4179,
+            "expected_hold_sessions": 60,
+            "pivots": {
+              "left_shoulder": {
+                "position": 687,
+                "date": "2026-09-04",
+                "price": 234.4976,
+                "kind": "high"
+              },
+              "trough_1": {
+                "position": 692,
+                "date": "2026-09-14",
+                "price": 208.93,
+                "kind": "low"
+              },
+              "head": {
+                "position": 708,
+                "date": "2026-10-06",
+                "price": 242.9816,
+                "kind": "high"
+              },
+              "trough_2": {
+                "position": 718,
+                "date": "2026-10-20",
+                "price": 212.4305,
+                "kind": "low"
+              },
+              "right_shoulder": {
+                "position": 719,
+                "date": "2026-10-21",
+                "price": 221.8354,
+                "kind": "high"
+              }
+            },
+            "notes": [
+              "This formed inside an existing downtrend, so it reads as a continuation rather than a reversal."
+            ]
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "NVDA",
+          "param_key": "iv_rank",
+          "label": "IV Rank / Percentile",
+          "layer": "options",
+          "status": "ok",
+          "weight": 6.0,
+          "effective_weight": 9.523809523809524,
+          "signal": 0.020057536537850404,
+          "raw_value": 98.61111111111111,
+          "display_value": "99",
+          "contribution": 0.042925708383683696,
+          "explanation": "HV Rank (proxy) 99 is in the richer part of its one-year range. Since you are buying premium, you are paying up, and a volatility contraction would erode the position even if you get the direction right. Using realised volatility as a stand-in \u2014 1 of the 60 implied-volatility snapshots needed for a true IV Rank have been collected so far. This switches over automatically.",
+          "detail": {
+            "source": "hv_proxy",
+            "observations": 1,
+            "required_observations": 60,
+            "atm_iv": 54.59
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "NVDA",
+          "param_key": "vol_risk_premium",
+          "label": "Volatility risk premium",
+          "layer": "options",
+          "status": "ok",
+          "weight": 6.0,
+          "effective_weight": 9.523809523809524,
+          "signal": 0.9999999999815417,
+          "raw_value": -70.14649928437524,
+          "display_value": "-70.1pts",
+          "contribution": 2.1401286395209413,
+          "explanation": "Implied volatility is 54.6% against 124.7% realised over 21 sessions \u2014 a spread of -70.1 points versus a typical 4.0. You are paying less than the usual premium for exposure to a stock that has been moving more than its options imply. That is the favourable side of this trade for a buyer.",
+          "detail": {
+            "implied_vol": 54.59,
+            "realised_vol": 124.74,
+            "spread": -70.15,
+            "normal_premium": 4.0,
+            "posture": "buy"
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "NVDA",
+          "param_key": "dte_fit",
+          "label": "Days-to-expiration fit",
+          "layer": "options",
+          "status": "ok",
+          "weight": 4.0,
+          "effective_weight": 6.349206349206349,
+          "signal": 0.32053052101554125,
+          "raw_value": 106.0,
+          "display_value": "106d",
+          "contribution": 0.45731769858572713,
+          "explanation": "The best available expiry is 106 days out \u2014 16 days longer than your 45-90 days window. More time, but more premium paid for it.",
+          "detail": {
+            "target_low": 45,
+            "target_high": 90,
+            "expiry": "2027-03-19"
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "NVDA",
+          "param_key": "delta_fit",
+          "label": "Delta proximity to target",
+          "layer": "options",
+          "status": "ok",
+          "weight": 5.0,
+          "effective_weight": 7.936507936507936,
+          "signal": 1.0,
+          "raw_value": 0.5090091272916686,
+          "display_value": "-0.51",
+          "contribution": 1.783440532967037,
+          "explanation": "The 160.00 put has a delta of 0.51, inside your 0.45-0.60 target band, so it gets full credit. Delta is computed with Black-Scholes from the chain's 51.0% implied volatility, because yfinance does not publish greeks.",
+          "detail": {
+            "target_low": 0.45,
+            "target_high": 0.6,
+            "contract": "NVDA270319P00160000"
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "NVDA",
+          "param_key": "earnings",
+          "label": "Earnings-date proximity",
+          "layer": "options",
+          "status": "ok",
+          "weight": 4.0,
+          "effective_weight": 6.349206349206349,
+          "signal": 7.811489408304491e-07,
+          "raw_value": 55.0,
+          "display_value": "55d",
+          "contribution": 1.1145061466890341e-06,
+          "explanation": "Earnings are 55 trading sessions away (24 Feb 2027), away from your 10-session sweet spot, so the volatility-expansion tailwind is weaker.",
+          "detail": {
+            "earnings_date": "2027-02-24",
+            "posture": "buy"
+          }
+        }
+      ],
+      "forward_returns": []
+    },
+    {
+      "run_id": 2,
+      "symbol": "QQQ",
+      "rank": 7,
+      "composite": 15.98421715384432,
+      "direction": "put",
+      "direction_label": "Put lean",
+      "conviction": 0.1871096339409935,
+      "net_signal": -0.1871096339409935,
+      "spot": 673.7232055664062,
+      "dollar_volume": 36613726152.396454,
+      "completeness": "10/11",
+      "tie_break_note": null,
+      "contract": {
+        "contract_symbol": "QQQ270319P00690000",
+        "kind": "put",
+        "strike": 690.0,
+        "expiry": "2027-03-19",
+        "dte": 106,
+        "bid": 40.95,
+        "ask": 41.2,
+        "mid": 41.075,
+        "spread_pct": 0.6086427267194157,
+        "open_interest": 25934.0,
+        "volume": 2.0,
+        "implied_volatility": 0.22116867706298826,
+        "delta": -0.5143287791080031
+      },
+      "options_notes": [
+        "Skipped 14 expiry/expiries that would close before the ~60-session hold this setup is expected to need."
+      ],
+      "parameters": [
+        {
+          "run_id": 2,
+          "symbol": "QQQ",
+          "param_key": "rsi",
+          "label": "RSI (14)",
+          "layer": "stock",
+          "status": "ok",
+          "weight": 8.0,
+          "effective_weight": 13.559322033898304,
+          "signal": -0.009076924919326993,
+          "raw_value": 50.816736581396405,
+          "display_value": "50.8",
+          "contribution": 0.12307694805867109,
+          "explanation": "RSI 50.8 sits between your 30/70 lines \u2014 momentum is not stretched in either direction. No directional edge.",
+          "detail": {
+            "oversold": 30.0,
+            "overbought": 70.0
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "QQQ",
+          "param_key": "ma_cross",
+          "label": "MA 20/50 crossover",
+          "layer": "stock",
+          "status": "ok",
+          "weight": 7.0,
+          "effective_weight": 11.864406779661017,
+          "signal": -0.9991208801819421,
+          "raw_value": -5.796972661350857,
+          "display_value": "-5.80%",
+          "contribution": 11.853976544531516,
+          "explanation": "The 20-day average (659.48) is 5.80% below the 50-day (700.06). The last crossover was 21 sessions ago, so this trend is established. Bearish lean.",
+          "detail": {
+            "ma20": 659.4797,
+            "ma50": 700.0621,
+            "bars_since_cross": 21
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "QQQ",
+          "param_key": "macd",
+          "label": "MACD crossover",
+          "layer": "stock",
+          "status": "ok",
+          "weight": 7.0,
+          "effective_weight": 11.864406779661017,
+          "signal": 0.999807529720792,
+          "raw_value": 0.6936464813003115,
+          "display_value": "+0.694%",
+          "contribution": -11.862123233975499,
+          "explanation": "The MACD line is above its signal line by 0.694% of price \u2014 upward momentum is currently in control. The lines crossed 3 sessions ago, which is the fresh-signal window you configured. Bullish lean.",
+          "detail": {
+            "histogram": 4.673257,
+            "bars_since_cross": 3
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "QQQ",
+          "param_key": "ma200",
+          "label": "200-day MA support/resistance",
+          "layer": "stock",
+          "status": "ok",
+          "weight": 6.0,
+          "effective_weight": 10.16949152542373,
+          "signal": -0.4656634632644724,
+          "raw_value": -1.513556153730823,
+          "display_value": "-1.51%",
+          "contribution": 4.735560643367515,
+          "explanation": "Price (673.72) is 1.51% below the 200-day average (684.08), which now sits overhead as resistance. The 200-day itself is rising (+0.75% over the past month). Bearish lean.",
+          "detail": {
+            "ma200": 684.0771,
+            "testing_level": false
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "QQQ",
+          "param_key": "volume",
+          "label": "Volume vs 30-day average",
+          "layer": "stock",
+          "status": "ok",
+          "weight": 5.0,
+          "effective_weight": 8.47457627118644,
+          "signal": 0.03354923363272306,
+          "raw_value": 0.25159123603403455,
+          "display_value": "0.25x",
+          "contribution": -0.28431553926036485,
+          "explanation": "Volume is 0.25x its 30-day average, below your 1.5x surge threshold. Price moved +6.28% over the last 5 sessions, so that participation is confirming buyers. No directional edge.",
+          "detail": {
+            "latest_volume": 13987884.0,
+            "average_volume": 55597660.0,
+            "move_pct": 6.277
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "QQQ",
+          "param_key": "head_shoulders",
+          "label": "Head & Shoulders",
+          "layer": "stock",
+          "status": "ok",
+          "weight": 5.0,
+          "effective_weight": 8.47457627118644,
+          "signal": -0.8832245251503734,
+          "raw_value": 1.0,
+          "display_value": "bearish \u00b7 confirmed",
+          "contribution": 7.484953602969265,
+          "explanation": "A bearish Head & Shoulders is complete \u2014 the neckline broke and the confirming lower low printed. The pattern rests on a lower high followed by a lower low, which is what makes it valid \u2014 symmetry here is 53% and is only a confidence factor. Shoulders are uneven (53% symmetry). That lowers confidence but does not invalidate the pattern \u2014 the lower-high/lower-low structure is what matters. The neckline slopes in the direction of the break, so the trend was already turning before the pattern completed \u2014 a higher-quality setup. This formed inside an existing downtrend, so it reads as a continuation rather than a reversal. The measured move projects roughly 648.11. Research puts this pattern's cost-surviving edge near a 60-trading-day hold, so an expiry shorter than that is trading a horizon the evidence does not support.",
+          "detail": {
+            "direction": "bearish",
+            "state": "confirmed",
+            "completion": 1.0,
+            "quality": 0.708,
+            "symmetry": 0.53,
+            "neckline_now": 689.8014,
+            "neckline_slope": -1.742859,
+            "is_continuation": true,
+            "in_pullback": false,
+            "target": 648.1143,
+            "expected_hold_sessions": 60,
+            "pivots": {
+              "left_shoulder": {
+                "position": 698,
+                "date": "2026-09-22",
+                "price": 748.35,
+                "kind": "high"
+              },
+              "trough_1": {
+                "position": 702,
+                "date": "2026-09-28",
+                "price": 731.63,
+                "kind": "low"
+              },
+              "head": {
+                "position": 708,
+                "date": "2026-10-06",
+                "price": 762.86,
+                "kind": "high"
+              },
+              "trough_2": {
+                "position": 716,
+                "date": "2026-10-16",
+                "price": 707.23,
+                "kind": "low"
+              },
+              "right_shoulder": {
+                "position": 719,
+                "date": "2026-10-21",
+                "price": 727.95,
+                "kind": "high"
+              }
+            },
+            "notes": [
+              "Shoulders are uneven (53% symmetry). That lowers confidence but does not invalidate the pattern \u2014 the lower-high/lower-low structure is what matters.",
+              "The neckline slopes in the direction of the break, so the trend was already turning before the pattern completed \u2014 a higher-quality setup.",
+              "This formed inside an existing downtrend, so it reads as a continuation rather than a reversal."
+            ]
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "QQQ",
+          "param_key": "iv_rank",
+          "label": "IV Rank / Percentile",
+          "layer": "options",
+          "status": "ok",
+          "weight": 6.0,
+          "effective_weight": 10.16949152542373,
+          "signal": 0.020057536537850404,
+          "raw_value": 98.61111111111111,
+          "display_value": "99",
+          "contribution": 0.03816567782395211,
+          "explanation": "HV Rank (proxy) 99 is in the richer part of its one-year range. Since you are buying premium, you are paying up, and a volatility contraction would erode the position even if you get the direction right. Using realised volatility as a stand-in \u2014 1 of the 60 implied-volatility snapshots needed for a true IV Rank have been collected so far. This switches over automatically.",
+          "detail": {
+            "source": "hv_proxy",
+            "observations": 1,
+            "required_observations": 60,
+            "atm_iv": 23.27
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "QQQ",
+          "param_key": "vol_risk_premium",
+          "label": "Volatility risk premium",
+          "layer": "options",
+          "status": "ok",
+          "weight": 6.0,
+          "effective_weight": 10.16949152542373,
+          "signal": 0.9999117397368317,
+          "raw_value": -24.00539692468807,
+          "display_value": "-24.0pts",
+          "contribution": 1.902641894191124,
+          "explanation": "Implied volatility is 23.3% against 47.3% realised over 21 sessions \u2014 a spread of -24.0 points versus a typical 4.0. You are paying less than the usual premium for exposure to a stock that has been moving more than its options imply. That is the favourable side of this trade for a buyer.",
+          "detail": {
+            "implied_vol": 23.27,
+            "realised_vol": 47.27,
+            "spread": -24.01,
+            "normal_premium": 4.0,
+            "posture": "buy"
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "QQQ",
+          "param_key": "dte_fit",
+          "label": "Days-to-expiration fit",
+          "layer": "options",
+          "status": "ok",
+          "weight": 4.0,
+          "effective_weight": 6.779661016949152,
+          "signal": 0.32053052101554125,
+          "raw_value": 106.0,
+          "display_value": "106d",
+          "contribution": 0.40660575223141593,
+          "explanation": "The best available expiry is 106 days out \u2014 16 days longer than your 45-90 days window. More time, but more premium paid for it.",
+          "detail": {
+            "target_low": 45,
+            "target_high": 90,
+            "expiry": "2027-03-19"
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "QQQ",
+          "param_key": "delta_fit",
+          "label": "Delta proximity to target",
+          "layer": "options",
+          "status": "ok",
+          "weight": 5.0,
+          "effective_weight": 8.47457627118644,
+          "signal": 1.0,
+          "raw_value": 0.5143287791080031,
+          "display_value": "-0.51",
+          "contribution": 1.5856748639067244,
+          "explanation": "The 690.00 put has a delta of 0.51, inside your 0.45-0.60 target band, so it gets full credit. Delta is computed with Black-Scholes from the chain's 22.1% implied volatility, because yfinance does not publish greeks.",
+          "detail": {
+            "target_low": 0.45,
+            "target_high": 0.6,
+            "contract": "QQQ270319P00690000"
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "QQQ",
+          "param_key": "earnings",
+          "label": "Earnings-date proximity",
+          "layer": "options",
+          "status": "not_applicable",
+          "weight": 4.0,
+          "effective_weight": 0.0,
+          "signal": null,
+          "raw_value": null,
+          "display_value": "\u2014",
+          "contribution": 0.0,
+          "explanation": "QQQ is a fund, so it has no earnings report. This parameter's weight has been redistributed across the others.",
+          "detail": {}
+        }
+      ],
+      "forward_returns": []
+    },
+    {
+      "run_id": 2,
+      "symbol": "META",
+      "rank": 8,
+      "composite": 14.731679560428177,
+      "direction": "call",
+      "direction_label": "Call lean",
+      "conviction": 0.18150892496682444,
+      "net_signal": 0.18150892496682444,
+      "spot": 635.719970703125,
+      "dollar_volume": 12406354414.057308,
+      "completeness": "11/11",
+      "tie_break_note": null,
+      "contract": {
+        "contract_symbol": "META270319C00650000",
+        "kind": "call",
+        "strike": 650.0,
+        "expiry": "2027-03-19",
+        "dte": 106,
+        "bid": 52.45,
+        "ask": 53.5,
+        "mid": 52.975,
+        "spread_pct": 1.982067012741854,
+        "open_interest": 5016.0,
+        "volume": 32.0,
+        "implied_volatility": 0.43601027862548825,
+        "delta": 0.5303250168089403
+      },
+      "options_notes": [
+        "Skipped 10 expiry/expiries that would close before the ~60-session hold this setup is expected to need."
+      ],
+      "parameters": [
+        {
+          "run_id": 2,
+          "symbol": "META",
+          "param_key": "rsi",
+          "label": "RSI (14)",
+          "layer": "stock",
+          "status": "ok",
+          "weight": 8.0,
+          "effective_weight": 12.698412698412698,
+          "signal": -0.0146992016038123,
+          "raw_value": 51.3174191924723,
+          "display_value": "51.3",
+          "contribution": -0.18665652830237842,
+          "explanation": "RSI 51.3 sits between your 30/70 lines \u2014 momentum is not stretched in either direction. No directional edge.",
+          "detail": {
+            "oversold": 30.0,
+            "overbought": 70.0
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "META",
+          "param_key": "ma_cross",
+          "label": "MA 20/50 crossover",
+          "layer": "stock",
+          "status": "ok",
+          "weight": 7.0,
+          "effective_weight": 11.11111111111111,
+          "signal": -0.9997512790313794,
+          "raw_value": -6.7441512826061745,
+          "display_value": "-6.74%",
+          "contribution": -11.108347544793103,
+          "explanation": "The 20-day average (620.03) is 6.74% below the 50-day (664.86). The last crossover was 19 sessions ago, so this trend is established. Bearish lean.",
+          "detail": {
+            "ma20": 620.0255,
+            "ma50": 664.865,
+            "bars_since_cross": 19
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "META",
+          "param_key": "macd",
+          "label": "MACD crossover",
+          "layer": "stock",
+          "status": "ok",
+          "weight": 7.0,
+          "effective_weight": 11.11111111111111,
+          "signal": 0.9999986833155936,
+          "raw_value": 1.067515523767133,
+          "display_value": "+1.068%",
+          "contribution": 11.111096481284372,
+          "explanation": "The MACD line is above its signal line by 1.068% of price \u2014 upward momentum is currently in control. The lines crossed 4 sessions ago, which is the fresh-signal window you configured. Bullish lean.",
+          "detail": {
+            "histogram": 6.786409,
+            "bars_since_cross": 4
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "META",
+          "param_key": "ma200",
+          "label": "200-day MA support/resistance",
+          "layer": "stock",
+          "status": "ok",
+          "weight": 6.0,
+          "effective_weight": 9.523809523809524,
+          "signal": 0.44787776732359075,
+          "raw_value": 1.446127045168509,
+          "display_value": "+1.45%",
+          "contribution": 4.2655025459389595,
+          "explanation": "Price (635.72) is within 1.5% of the 200-day average (626.66) \u2014 an active test of this level, which often resolves sharply. The 200-day itself is falling (-0.72% over the past month). Bullish lean.",
+          "detail": {
+            "ma200": 626.6577,
+            "testing_level": true
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "META",
+          "param_key": "volume",
+          "label": "Volume vs 30-day average",
+          "layer": "stock",
+          "status": "ok",
+          "weight": 5.0,
+          "effective_weight": 7.936507936507936,
+          "signal": 0.02378942034033358,
+          "raw_value": 0.152844755217919,
+          "display_value": "0.15x",
+          "contribution": 0.18880492333598078,
+          "explanation": "Volume is 0.15x its 30-day average, below your 1.5x surge threshold. Price moved +4.24% over the last 5 sessions, so that participation is confirming buyers. No directional edge.",
+          "detail": {
+            "latest_volume": 3186268.0,
+            "average_volume": 20846433.333333332,
+            "move_pct": 4.235
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "META",
+          "param_key": "head_shoulders",
+          "label": "Head & Shoulders",
+          "layer": "stock",
+          "status": "ok",
+          "weight": 5.0,
+          "effective_weight": 7.936507936507936,
+          "signal": 0.8413974451874231,
+          "raw_value": 1.0,
+          "display_value": "bullish \u00b7 confirmed",
+          "contribution": 6.677757501487484,
+          "explanation": "A bullish Head & Shoulders is complete \u2014 the neckline broke and the confirming higher high printed. The pattern rests on a higher low followed by a higher high, which is what makes it valid \u2014 symmetry here is 65% and is only a confidence factor. This formed inside an existing uptrend, so it reads as a continuation rather than a reversal. Volume on the break ran 1.9x its 30-day average. Treat that as mild support only \u2014 research associates the volume spike at pattern completion with crowding rather than confirmation. The measured move projects roughly 672.70. Research puts this pattern's cost-surviving edge near a 60-trading-day hold, so an expiry shorter than that is trading a horizon the evidence does not support.",
+          "detail": {
+            "direction": "bullish",
+            "state": "confirmed",
+            "completion": 1.0,
+            "quality": 0.603,
+            "symmetry": 0.654,
+            "neckline_now": 553.8481,
+            "neckline_slope": -3.873263,
+            "is_continuation": true,
+            "in_pullback": false,
+            "target": 672.7048,
+            "expected_hold_sessions": 60,
+            "pivots": {
+              "left_shoulder": {
+                "position": 642,
+                "date": "2026-07-02",
+                "price": 579.9623,
+                "kind": "low"
+              },
+              "trough_1": {
+                "position": 650,
+                "date": "2026-07-15",
+                "price": 685.539,
+                "kind": "high"
+              },
+              "head": {
+                "position": 661,
+                "date": "2026-07-30",
+                "price": 524.0764,
+                "kind": "low"
+              },
+              "trough_2": {
+                "position": 669,
+                "date": "2026-08-11",
+                "price": 611.947,
+                "kind": "high"
+              },
+              "right_shoulder": {
+                "position": 675,
+                "date": "2026-08-19",
+                "price": 536.8463,
+                "kind": "low"
+              }
+            },
+            "notes": [
+              "This formed inside an existing uptrend, so it reads as a continuation rather than a reversal.",
+              "Volume on the break ran 1.9x its 30-day average. Treat that as mild support only \u2014 research associates the volume spike at pattern completion with crowding rather than confirmation."
+            ]
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "META",
+          "param_key": "iv_rank",
+          "label": "IV Rank / Percentile",
+          "layer": "options",
+          "status": "ok",
+          "weight": 6.0,
+          "effective_weight": 9.523809523809524,
+          "signal": 0.15056727754481816,
+          "raw_value": 71.62698412698413,
+          "display_value": "72",
+          "contribution": 0.2602790922127755,
+          "explanation": "HV Rank (proxy) 72 is in the richer part of its one-year range. Since you are buying premium, you are paying up, and a volatility contraction would erode the position even if you get the direction right. Using realised volatility as a stand-in \u2014 1 of the 60 implied-volatility snapshots needed for a true IV Rank have been collected so far. This switches over automatically.",
+          "detail": {
+            "source": "hv_proxy",
+            "observations": 1,
+            "required_observations": 60,
+            "atm_iv": 39.53
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "META",
+          "param_key": "vol_risk_premium",
+          "label": "Volatility risk premium",
+          "layer": "options",
+          "status": "ok",
+          "weight": 6.0,
+          "effective_weight": 9.523809523809524,
+          "signal": 0.9850219361435272,
+          "raw_value": -8.558231569854193,
+          "display_value": "-8.6pts",
+          "contribution": 1.702764501887158,
+          "explanation": "Implied volatility is 39.5% against 48.1% realised over 21 sessions \u2014 a spread of -8.6 points versus a typical 4.0. You are paying less than the usual premium for exposure to a stock that has been moving more than its options imply. That is the favourable side of this trade for a buyer.",
+          "detail": {
+            "implied_vol": 39.53,
+            "realised_vol": 48.09,
+            "spread": -8.56,
+            "normal_premium": 4.0,
+            "posture": "buy"
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "META",
+          "param_key": "dte_fit",
+          "label": "Days-to-expiration fit",
+          "layer": "options",
+          "status": "ok",
+          "weight": 4.0,
+          "effective_weight": 6.349206349206349,
+          "signal": 0.32053052101554125,
+          "raw_value": 106.0,
+          "display_value": "106d",
+          "contribution": 0.3693914304037271,
+          "explanation": "The best available expiry is 106 days out \u2014 16 days longer than your 45-90 days window. More time, but more premium paid for it.",
+          "detail": {
+            "target_low": 45,
+            "target_high": 90,
+            "expiry": "2027-03-19"
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "META",
+          "param_key": "delta_fit",
+          "label": "Delta proximity to target",
+          "layer": "options",
+          "status": "ok",
+          "weight": 5.0,
+          "effective_weight": 7.936507936507936,
+          "signal": 1.0,
+          "raw_value": 0.5303250168089403,
+          "display_value": "+0.53",
+          "contribution": 1.4405470235462257,
+          "explanation": "The 650.00 call has a delta of 0.53, inside your 0.45-0.60 target band, so it gets full credit. Delta is computed with Black-Scholes from the chain's 43.6% implied volatility, because yfinance does not publish greeks.",
+          "detail": {
+            "target_low": 0.45,
+            "target_high": 0.6,
+            "contract": "META270319C00650000"
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "META",
+          "param_key": "earnings",
+          "label": "Earnings-date proximity",
+          "layer": "options",
+          "status": "ok",
+          "weight": 4.0,
+          "effective_weight": 6.349206349206349,
+          "signal": 0.009145947038427879,
+          "raw_value": 36.0,
+          "display_value": "36d",
+          "contribution": 0.010540133426974957,
+          "explanation": "Earnings are 36 trading sessions away (27 Jan 2027), away from your 10-session sweet spot, so the volatility-expansion tailwind is weaker.",
+          "detail": {
+            "earnings_date": "2027-01-27",
+            "posture": "buy"
+          }
+        }
+      ],
+      "forward_returns": []
+    },
+    {
+      "run_id": 2,
+      "symbol": "SPY",
+      "rank": 9,
+      "composite": 5.44086972496427,
+      "direction": "put",
+      "direction_label": "Put lean",
+      "conviction": 0.06369346784956859,
+      "net_signal": -0.06369346784956859,
+      "spot": 738.65087890625,
+      "dollar_volume": 40970577818.60558,
+      "completeness": "10/11",
+      "tie_break_note": null,
+      "contract": {
+        "contract_symbol": "SPY270319P00755000",
+        "kind": "put",
+        "strike": 755.0,
+        "expiry": "2027-03-19",
+        "dte": 106,
+        "bid": 31.7,
+        "ask": 32.17,
+        "mid": 31.935000000000002,
+        "spread_pct": 1.4717394708000702,
+        "open_interest": 6936.0,
+        "volume": 44.0,
+        "implied_volatility": 0.1431970446777344,
+        "delta": -0.5331886233851846
+      },
+      "options_notes": [
+        "Skipped 14 expiry/expiries that would close before the ~60-session hold this setup is expected to need."
+      ],
+      "parameters": [
+        {
+          "run_id": 2,
+          "symbol": "SPY",
+          "param_key": "rsi",
+          "label": "RSI (14)",
+          "layer": "stock",
+          "status": "ok",
+          "weight": 8.0,
+          "effective_weight": 13.559322033898304,
+          "signal": 0.006458205429620584,
+          "raw_value": 49.41818751996504,
+          "display_value": "49.4",
+          "contribution": -0.08756888718129605,
+          "explanation": "RSI 49.4 sits between your 30/70 lines \u2014 momentum is not stretched in either direction. No directional edge.",
+          "detail": {
+            "oversold": 30.0,
+            "overbought": 70.0
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "SPY",
+          "param_key": "ma_cross",
+          "label": "MA 20/50 crossover",
+          "layer": "stock",
+          "status": "ok",
+          "weight": 7.0,
+          "effective_weight": 11.864406779661017,
+          "signal": -0.9466888814228964,
+          "raw_value": -2.698305214247864,
+          "display_value": "-2.70%",
+          "contribution": 11.231901982983517,
+          "explanation": "The 20-day average (734.30) is 2.70% below the 50-day (754.67). The last crossover was 19 sessions ago, so this trend is established. Bearish lean.",
+          "detail": {
+            "ma20": 734.302,
+            "ma50": 754.6652,
+            "bars_since_cross": 19
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "SPY",
+          "param_key": "macd",
+          "label": "MACD crossover",
+          "layer": "stock",
+          "status": "ok",
+          "weight": 7.0,
+          "effective_weight": 11.864406779661017,
+          "signal": 0.9770515986224102,
+          "raw_value": 0.3342085233715847,
+          "display_value": "+0.334%",
+          "contribution": -11.592137610774358,
+          "explanation": "The MACD line is above its signal line by 0.334% of price \u2014 upward momentum is currently in control. The lines crossed 2 sessions ago, which is the fresh-signal window you configured. Bullish lean.",
+          "detail": {
+            "histogram": 2.468634,
+            "bars_since_cross": 2
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "SPY",
+          "param_key": "ma200",
+          "label": "200-day MA support/resistance",
+          "layer": "stock",
+          "status": "ok",
+          "weight": 6.0,
+          "effective_weight": 10.16949152542373,
+          "signal": 0.2866437584500259,
+          "raw_value": 0.8847171542464348,
+          "display_value": "+0.88%",
+          "contribution": -2.9150212723731443,
+          "explanation": "Price (738.65) is within 1.5% of the 200-day average (732.17) \u2014 an active test of this level, which often resolves sharply. The 200-day itself is rising (+0.76% over the past month). Mildly bullish.",
+          "detail": {
+            "ma200": 732.1732,
+            "testing_level": true
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "SPY",
+          "param_key": "volume",
+          "label": "Volume vs 30-day average",
+          "layer": "stock",
+          "status": "ok",
+          "weight": 5.0,
+          "effective_weight": 8.47457627118644,
+          "signal": 0.022700994283049242,
+          "raw_value": 0.18960722153068627,
+          "display_value": "0.19x",
+          "contribution": -0.19238130748346813,
+          "explanation": "Volume is 0.19x its 30-day average, below your 1.5x surge threshold. Price moved +3.06% over the last 5 sessions, so that participation is confirming buyers. No directional edge.",
+          "detail": {
+            "latest_volume": 10670786.0,
+            "average_volume": 56278373.333333336,
+            "move_pct": 3.063
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "SPY",
+          "param_key": "head_shoulders",
+          "label": "Head & Shoulders",
+          "layer": "stock",
+          "status": "ok",
+          "weight": 5.0,
+          "effective_weight": 8.47457627118644,
+          "signal": -0.9035847928465138,
+          "raw_value": 1.0,
+          "display_value": "bearish \u00b7 confirmed",
+          "contribution": 7.657498244461981,
+          "explanation": "A bearish Head & Shoulders is complete \u2014 the neckline broke and the confirming lower low printed. The pattern rests on a lower high followed by a lower low, which is what makes it valid \u2014 symmetry here is 70% and is only a confidence factor. The neckline slopes in the direction of the break, so the trend was already turning before the pattern completed \u2014 a higher-quality setup. Volume on the break ran 3.2x its 30-day average. Treat that as mild support only \u2014 research associates the volume spike at pattern completion with crowding rather than confirmation. The measured move projects roughly 663.31. Research puts this pattern's cost-surviving edge near a 60-trading-day hold, so an expiry shorter than that is trading a horizon the evidence does not support.",
+          "detail": {
+            "direction": "bearish",
+            "state": "confirmed",
+            "completion": 1.0,
+            "quality": 0.759,
+            "symmetry": 0.697,
+            "neckline_now": 701.8226,
+            "neckline_slope": -4.412491,
+            "is_continuation": false,
+            "in_pullback": false,
+            "target": 663.3051,
+            "expected_hold_sessions": 60,
+            "pivots": {
+              "left_shoulder": {
+                "position": 724,
+                "date": "2026-10-28",
+                "price": 773.36,
+                "kind": "high"
+              },
+              "trough_1": {
+                "position": 726,
+                "date": "2026-10-30",
+                "price": 750.36,
+                "kind": "low"
+              },
+              "head": {
+                "position": 729,
+                "date": "2026-11-04",
+                "price": 775.64,
+                "kind": "high"
+              },
+              "trough_2": {
+                "position": 730,
+                "date": "2026-11-05",
+                "price": 732.71,
+                "kind": "low"
+              },
+              "right_shoulder": {
+                "position": 735,
+                "date": "2026-11-12",
+                "price": 763.04,
+                "kind": "high"
+              }
+            },
+            "notes": [
+              "The neckline slopes in the direction of the break, so the trend was already turning before the pattern completed \u2014 a higher-quality setup.",
+              "Volume on the break ran 3.2x its 30-day average. Treat that as mild support only \u2014 research associates the volume spike at pattern completion with crowding rather than confirmation."
+            ]
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "SPY",
+          "param_key": "iv_rank",
+          "label": "IV Rank / Percentile",
+          "layer": "options",
+          "status": "ok",
+          "weight": 6.0,
+          "effective_weight": 10.16949152542373,
+          "signal": 0.020691112270087884,
+          "raw_value": 98.21428571428571,
+          "display_value": "98",
+          "contribution": 0.013402257906576169,
+          "explanation": "HV Rank (proxy) 98 is in the richer part of its one-year range. Since you are buying premium, you are paying up, and a volatility contraction would erode the position even if you get the direction right. Using realised volatility as a stand-in \u2014 1 of the 60 implied-volatility snapshots needed for a true IV Rank have been collected so far. This switches over automatically.",
+          "detail": {
+            "source": "hv_proxy",
+            "observations": 1,
+            "required_observations": 60,
+            "atm_iv": 15.07
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "SPY",
+          "param_key": "vol_risk_premium",
+          "label": "Volatility risk premium",
+          "layer": "options",
+          "status": "ok",
+          "weight": 6.0,
+          "effective_weight": 10.16949152542373,
+          "signal": 0.9988567095391715,
+          "raw_value": -16.31810258143152,
+          "display_value": "-16.3pts",
+          "contribution": 0.6469896377833128,
+          "explanation": "Implied volatility is 15.1% against 31.4% realised over 21 sessions \u2014 a spread of -16.3 points versus a typical 4.0. You are paying less than the usual premium for exposure to a stock that has been moving more than its options imply. That is the favourable side of this trade for a buyer.",
+          "detail": {
+            "implied_vol": 15.07,
+            "realised_vol": 31.39,
+            "spread": -16.32,
+            "normal_premium": 4.0,
+            "posture": "buy"
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "SPY",
+          "param_key": "dte_fit",
+          "label": "Days-to-expiration fit",
+          "layer": "options",
+          "status": "ok",
+          "weight": 4.0,
+          "effective_weight": 6.779661016949152,
+          "signal": 0.32053052101554125,
+          "raw_value": 106.0,
+          "display_value": "106d",
+          "contribution": 0.13841152837361928,
+          "explanation": "The best available expiry is 106 days out \u2014 16 days longer than your 45-90 days window. More time, but more premium paid for it.",
+          "detail": {
+            "target_low": 45,
+            "target_high": 90,
+            "expiry": "2027-03-19"
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "SPY",
+          "param_key": "delta_fit",
+          "label": "Delta proximity to target",
+          "layer": "options",
+          "status": "ok",
+          "weight": 5.0,
+          "effective_weight": 8.47457627118644,
+          "signal": 1.0,
+          "raw_value": 0.5331886233851846,
+          "display_value": "-0.53",
+          "contribution": 0.5397751512675303,
+          "explanation": "The 755.00 put has a delta of 0.53, inside your 0.45-0.60 target band, so it gets full credit. Delta is computed with Black-Scholes from the chain's 14.3% implied volatility, because yfinance does not publish greeks.",
+          "detail": {
+            "target_low": 0.45,
+            "target_high": 0.6,
+            "contract": "SPY270319P00755000"
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "SPY",
+          "param_key": "earnings",
+          "label": "Earnings-date proximity",
+          "layer": "options",
+          "status": "not_applicable",
+          "weight": 4.0,
+          "effective_weight": 0.0,
+          "signal": null,
+          "raw_value": null,
+          "display_value": "\u2014",
+          "contribution": 0.0,
+          "explanation": "SPY is a fund, so it has no earnings report. This parameter's weight has been redistributed across the others.",
+          "detail": {}
+        }
+      ],
+      "forward_returns": []
+    },
+    {
+      "run_id": 2,
+      "symbol": "AMD",
+      "rank": 10,
+      "composite": 3.2004713663292477,
+      "direction": "neutral",
+      "direction_label": "No clear edge",
+      "conviction": 0.03998847698753613,
+      "net_signal": 0.03998847698753613,
+      "spot": 489.81500244140625,
+      "dollar_volume": 18638669805.98028,
+      "completeness": "11/11",
+      "tie_break_note": null,
+      "contract": {
+        "contract_symbol": "AMD270319C00510000",
+        "kind": "call",
+        "strike": 510.0,
+        "expiry": "2027-03-19",
+        "dte": 106,
+        "bid": 53.5,
+        "ask": 54.55,
+        "mid": 54.025,
+        "spread_pct": 1.9435446552521929,
+        "open_interest": 804.0,
+        "volume": 45.0,
+        "implied_volatility": 0.5902750933837893,
+        "delta": 0.5284423997224681
+      },
+      "options_notes": [
+        "Skipped 10 expiry/expiries that would close before the ~60-session hold this setup is expected to need."
+      ],
+      "parameters": [
+        {
+          "run_id": 2,
+          "symbol": "AMD",
+          "param_key": "rsi",
+          "label": "RSI (14)",
+          "layer": "stock",
+          "status": "ok",
+          "weight": 8.0,
+          "effective_weight": 12.698412698412698,
+          "signal": -0.00716656974629358,
+          "raw_value": 50.64544164908486,
+          "display_value": "50.6",
+          "contribution": -0.09100406027039466,
+          "explanation": "RSI 50.6 sits between your 30/70 lines \u2014 momentum is not stretched in either direction. No directional edge.",
+          "detail": {
+            "oversold": 30.0,
+            "overbought": 70.0
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "AMD",
+          "param_key": "ma_cross",
+          "label": "MA 20/50 crossover",
+          "layer": "stock",
+          "status": "ok",
+          "weight": 7.0,
+          "effective_weight": 11.11111111111111,
+          "signal": -0.9999988466513967,
+          "raw_value": -10.774490716259963,
+          "display_value": "-10.77%",
+          "contribution": -11.11109829612663,
+          "explanation": "The 20-day average (476.86) is 10.77% below the 50-day (534.45). The last crossover was 20 sessions ago, so this trend is established. Bearish lean.",
+          "detail": {
+            "ma20": 476.8623,
+            "ma50": 534.4461,
+            "bars_since_cross": 20
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "AMD",
+          "param_key": "macd",
+          "label": "MACD crossover",
+          "layer": "stock",
+          "status": "ok",
+          "weight": 7.0,
+          "effective_weight": 11.11111111111111,
+          "signal": 0.9962620900271315,
+          "raw_value": 0.4710378848581229,
+          "display_value": "+0.471%",
+          "contribution": 11.069578778079238,
+          "explanation": "The MACD line is above its signal line by 0.471% of price \u2014 upward momentum is currently in control. The lines crossed today, which is the fresh-signal window you configured. Bullish lean.",
+          "detail": {
+            "histogram": 2.307214,
+            "bars_since_cross": 0
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "AMD",
+          "param_key": "ma200",
+          "label": "200-day MA support/resistance",
+          "layer": "stock",
+          "status": "ok",
+          "weight": 6.0,
+          "effective_weight": 9.523809523809524,
+          "signal": 0.9990903756394056,
+          "raw_value": 11.542756648727847,
+          "display_value": "+11.54%",
+          "contribution": 9.515146434661006,
+          "explanation": "Price (489.82) is 11.54% above the 200-day average (439.13), the long-term line institutions watch as support. The 200-day itself is rising (+6.34% over the past month). Bullish lean.",
+          "detail": {
+            "ma200": 439.1276,
+            "testing_level": false
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "AMD",
+          "param_key": "volume",
+          "label": "Volume vs 30-day average",
+          "layer": "stock",
+          "status": "ok",
+          "weight": 5.0,
+          "effective_weight": 7.936507936507936,
+          "signal": 0.03404155185256297,
+          "raw_value": 0.24542372569632326,
+          "display_value": "0.25x",
+          "contribution": 0.27017104644891243,
+          "explanation": "Volume is 0.25x its 30-day average, below your 1.5x surge threshold. Price moved +20.64% over the last 5 sessions, so that participation is confirming buyers. No directional edge.",
+          "detail": {
+            "latest_volume": 9518913.0,
+            "average_volume": 38785626.666666664,
+            "move_pct": 20.635
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "AMD",
+          "param_key": "head_shoulders",
+          "label": "Head & Shoulders",
+          "layer": "stock",
+          "status": "ok",
+          "weight": 5.0,
+          "effective_weight": 7.936507936507936,
+          "signal": -0.9123396066465341,
+          "raw_value": 1.0,
+          "display_value": "bearish \u00b7 confirmed",
+          "contribution": -7.240790528940747,
+          "explanation": "A bearish Head & Shoulders is complete \u2014 the neckline broke and the confirming lower low printed. The pattern rests on a lower high followed by a lower low, which is what makes it valid \u2014 symmetry here is 45% and is only a confidence factor. Shoulders are uneven (45% symmetry). That lowers confidence but does not invalidate the pattern \u2014 the lower-high/lower-low structure is what matters. The neckline slopes in the direction of the break, so the trend was already turning before the pattern completed \u2014 a higher-quality setup. This formed inside an existing downtrend, so it reads as a continuation rather than a reversal. Volume on the break ran 3.2x its 30-day average. Treat that as mild support only \u2014 research associates the volume spike at pattern completion with crowding rather than confirmation. The measured move projects roughly 341.49. Research puts this pattern's cost-surviving edge near a 60-trading-day hold, so an expiry shorter than that is trading a horizon the evidence does not support.",
+          "detail": {
+            "direction": "bearish",
+            "state": "confirmed",
+            "completion": 1.0,
+            "quality": 0.781,
+            "symmetry": 0.452,
+            "neckline_now": 435.0939,
+            "neckline_slope": -5.192778,
+            "is_continuation": true,
+            "in_pullback": false,
+            "target": 341.4872,
+            "expected_hold_sessions": 60,
+            "pivots": {
+              "left_shoulder": {
+                "position": 701,
+                "date": "2026-09-25",
+                "price": 639.0,
+                "kind": "high"
+              },
+              "trough_1": {
+                "position": 702,
+                "date": "2026-09-28",
+                "price": 596.07,
+                "kind": "low"
+              },
+              "head": {
+                "position": 708,
+                "date": "2026-10-06",
+                "price": 658.52,
+                "kind": "high"
+              },
+              "trough_2": {
+                "position": 720,
+                "date": "2026-10-22",
+                "price": 502.6,
+                "kind": "low"
+              },
+              "right_shoulder": {
+                "position": 724,
+                "date": "2026-10-28",
+                "price": 579.18,
+                "kind": "high"
+              }
+            },
+            "notes": [
+              "Shoulders are uneven (45% symmetry). That lowers confidence but does not invalidate the pattern \u2014 the lower-high/lower-low structure is what matters.",
+              "The neckline slopes in the direction of the break, so the trend was already turning before the pattern completed \u2014 a higher-quality setup.",
+              "This formed inside an existing downtrend, so it reads as a continuation rather than a reversal.",
+              "Volume on the break ran 3.2x its 30-day average. Treat that as mild support only \u2014 research associates the volume spike at pattern completion with crowding rather than confirmation."
+            ]
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "AMD",
+          "param_key": "iv_rank",
+          "label": "IV Rank / Percentile",
+          "layer": "options",
+          "status": "ok",
+          "weight": 6.0,
+          "effective_weight": 9.523809523809524,
+          "signal": 0.022017573014717642,
+          "raw_value": 97.42063492063492,
+          "display_value": "97",
+          "contribution": 0.008385230588766028,
+          "explanation": "HV Rank (proxy) 97 is in the richer part of its one-year range. Since you are buying premium, you are paying up, and a volatility contraction would erode the position even if you get the direction right. Using realised volatility as a stand-in \u2014 1 of the 60 implied-volatility snapshots needed for a true IV Rank have been collected so far. This switches over automatically.",
+          "detail": {
+            "source": "hv_proxy",
+            "observations": 1,
+            "required_observations": 60,
+            "atm_iv": 64.31
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "AMD",
+          "param_key": "vol_risk_premium",
+          "label": "Volatility risk premium",
+          "layer": "options",
+          "status": "ok",
+          "weight": 6.0,
+          "effective_weight": 9.523809523809524,
+          "signal": 0.9999999999595433,
+          "raw_value": -67.79236051916052,
+          "display_value": "-67.8pts",
+          "contribution": 0.38084263796112694,
+          "explanation": "Implied volatility is 64.3% against 132.1% realised over 21 sessions \u2014 a spread of -67.8 points versus a typical 4.0. You are paying less than the usual premium for exposure to a stock that has been moving more than its options imply. That is the favourable side of this trade for a buyer.",
+          "detail": {
+            "implied_vol": 64.31,
+            "realised_vol": 132.1,
+            "spread": -67.79,
+            "normal_premium": 4.0,
+            "posture": "buy"
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "AMD",
+          "param_key": "dte_fit",
+          "label": "Days-to-expiration fit",
+          "layer": "options",
+          "status": "ok",
+          "weight": 4.0,
+          "effective_weight": 6.349206349206349,
+          "signal": 0.32053052101554125,
+          "raw_value": 106.0,
+          "display_value": "106d",
+          "contribution": 0.0813811261170345,
+          "explanation": "The best available expiry is 106 days out \u2014 16 days longer than your 45-90 days window. More time, but more premium paid for it.",
+          "detail": {
+            "target_low": 45,
+            "target_high": 90,
+            "expiry": "2027-03-19"
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "AMD",
+          "param_key": "delta_fit",
+          "label": "Delta proximity to target",
+          "layer": "options",
+          "status": "ok",
+          "weight": 5.0,
+          "effective_weight": 7.936507936507936,
+          "signal": 1.0,
+          "raw_value": 0.5284423997224681,
+          "display_value": "+0.53",
+          "contribution": 0.3173688649804455,
+          "explanation": "The 510.00 call has a delta of 0.53, inside your 0.45-0.60 target band, so it gets full credit. Delta is computed with Black-Scholes from the chain's 59.0% implied volatility, because yfinance does not publish greeks.",
+          "detail": {
+            "target_low": 0.45,
+            "target_high": 0.6,
+            "contract": "AMD270319C00510000"
+          }
+        },
+        {
+          "run_id": 2,
+          "symbol": "AMD",
+          "param_key": "earnings",
+          "label": "Earnings-date proximity",
+          "layer": "options",
+          "status": "ok",
+          "weight": 4.0,
+          "effective_weight": 6.349206349206349,
+          "signal": 0.0019304541362277093,
+          "raw_value": 40.0,
+          "display_value": "40d",
+          "contribution": 0.0004901328304891154,
+          "explanation": "Earnings are 40 trading sessions away (02 Feb 2027), away from your 10-session sweet spot, so the volatility-expansion tailwind is weaker.",
+          "detail": {
+            "earnings_date": "2027-02-02",
+            "posture": "buy"
+          }
+        }
+      ],
+      "forward_returns": []
+    }
+  ]
+}
